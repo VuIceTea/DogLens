@@ -10,6 +10,7 @@ import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
+import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.activityViewModels
 import androidx.fragment.app.setFragmentResultListener
@@ -26,8 +27,11 @@ import com.example.doglens.ui.camera.ImagePreviewFragment
 import com.example.doglens.ui.dog.DogDetailFragment
 import com.example.doglens.ui.camera.CameraFragment
 import com.example.doglens.ui.article.openArticleCatalog
+import com.example.doglens.ui.article.articleCoverRowParams
+import com.example.doglens.ui.article.renderArticleCoverRow
 import com.google.android.material.snackbar.Snackbar
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.joinAll
 
 class HomeFragment : Fragment(R.layout.fragment_home) {
     private val viewModel: HomeViewModel by activityViewModels()
@@ -40,11 +44,16 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
 
         setupHomeFeatures(view)
         setupPopularDogs(view)
+        setupNews(view)
         setupPickImage(view)
+        bindPullRefresh(view.findViewById(R.id.pullRefresh)) {
+            joinAll(viewModel.refreshPopularDogs(), viewModel.refreshNews())
+        }
     }
 
     private fun setupPickImage(view: View) {
         view.findViewById<View>(R.id.btnChooseImage).setOnClickListener {
+            if (!(requireActivity() as MainActivity).requireAccount()) return@setOnClickListener
             if (parentFragmentManager.findFragmentByTag(PickImageBottomSheet.TAG) == null) {
                 PickImageBottomSheet().show(parentFragmentManager, PickImageBottomSheet.TAG)
             }
@@ -141,7 +150,6 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
 
     // Hiển thị các giống chó phổ biến
     private fun setupPopularDogs(view: View) {
-        bindPullRefresh(view.findViewById(R.id.pullRefresh)) { viewModel.refreshPopularDogs().join() }
         val recyclerView = view.findViewById<RecyclerView>(
             R.id.rvHomePopular
         )
@@ -180,6 +188,35 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
                     }
                 } finally {
                     loadError.dismiss()
+                }
+            }
+        }
+    }
+
+    private fun setupNews(view: View) {
+        val section = view.findViewById<View>(R.id.homeNewsSection)
+        val scroll = view.findViewById<View>(R.id.homeNewsScroll)
+        val row = view.findViewById<LinearLayout>(R.id.homeNewsRow)
+        val retry = view.findViewById<View>(R.id.btnRetryHomeNews)
+        view.findViewById<View>(R.id.btnAllHomeNews).setOnClickListener { openArticleCatalog() }
+        retry.setOnClickListener { viewModel.refreshNews() }
+        viewLifecycleOwner.lifecycleScope.launch {
+            viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
+                viewModel.news.collect { state ->
+                    section.isVisible = state !is HomeNewsState.Content || state.rows.isNotEmpty()
+                    scroll.isVisible = state != HomeNewsState.Error
+                    retry.isVisible = state == HomeNewsState.Error
+                    when (state) {
+                        HomeNewsState.Loading -> {
+                            row.removeAllViews()
+                            repeat(2) { index ->
+                                val placeholder = layoutInflater.inflate(R.layout.item_home_news_skeleton, row, false)
+                                row.addView(placeholder, articleCoverRowParams(index == 0))
+                            }
+                        }
+                        HomeNewsState.Error -> row.removeAllViews()
+                        is HomeNewsState.Content -> renderArticleCoverRow(row, state.rows)
+                    }
                 }
             }
         }

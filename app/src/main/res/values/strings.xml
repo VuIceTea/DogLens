@@ -1,4 +1,11 @@
 <resources>
+    <string name="home_news_title">Tin tức</string>
+    <string name="home_news_all">Xem tất cả</string>
+    <string name="home_news_retry">Chưa tải được tin tức. Thử lại</string>
+    <string name="profile_logout_confirm_title">Xác nhận đăng xuất</string>
+    <string name="profile_logout_confirm_message">Bạn có chắc muốn đăng xuất khỏi DogLens?</string>
+    <string name="profile_logout_cancel">Hủy</string>
+    <string name="profile_logout_action">Đăng xuất</string>
     <string name="facebook_app_id">1082271264820411</string>
     <string name="facebook_client_token">e7f428e29e936c4c793f4c44a044d25f</string>
     <string name="app_name">DogLens</string>

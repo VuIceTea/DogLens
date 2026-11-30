@@ -18,3 +18,11 @@ data class User(
     val hasCustomAvatar: Boolean = false,
     val premiumUntil: Long? = null
 )
+
+enum class ProfileField(val documentKey: String, val valueOfUser: (User) -> String) {
+    FULL_NAME("fullName", User::fullName),
+    BIRTH_DATE("birthDate", User::birthDate),
+    GENDER("gender", User::gender),
+    PHONE("phoneNumber", User::phoneNumber),
+    ADDRESS("address", User::address)
+}

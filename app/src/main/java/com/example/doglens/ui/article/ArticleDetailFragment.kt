@@ -17,6 +17,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.example.doglens.R
+import com.example.doglens.MainActivity
 import com.example.doglens.utils.addCatalogSources
 import com.example.doglens.utils.bindPullRefresh
 import com.example.doglens.utils.wrapForPullRefresh
@@ -36,7 +37,11 @@ class ArticleDetailFragment : Fragment(R.layout.fragment_article_detail) {
         bindPullRefresh(refresh) { viewModel.load(articleId, retry = true)?.join() }
         val loadStatus = view.findViewById<TextView>(R.id.articleLoadStatus)
         loadStatus.setOnClickListener { viewModel.load(articleId, retry = true) }
-        bookmarkButton.setOnClickListener { viewModel.toggleBookmark() }
+        bookmarkButton.setOnClickListener {
+            if ((requireActivity() as MainActivity).requireAccount()) {
+                viewModel.toggleBookmark()
+            }
+        }
         viewLifecycleOwner.lifecycleScope.launch {
             viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
                 viewModel.state.collect { state ->

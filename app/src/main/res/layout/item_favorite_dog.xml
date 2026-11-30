@@ -4,6 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginBottom="10dp"
+    app:cardBackgroundColor="#FEFEFE"
     app:cardCornerRadius="18dp"
     app:cardElevation="2dp"
     app:strokeColor="#EDF1F7"
@@ -12,8 +13,7 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:background="#fefefe">
+        android:orientation="vertical">
 
         <FrameLayout
             android:layout_width="match_parent"
@@ -71,59 +71,6 @@
                 android:textSize="14sp"/>
 
 
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:orientation="vertical"
-                android:gravity="center_vertical">
-
-                <!-- Weight -->
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:gravity="center_vertical"
-                    android:orientation="horizontal">
-
-                    <ImageView
-                        android:layout_width="16dp"
-                        android:layout_height="16dp"
-                        android:src="@drawable/ic_weight"
-                        android:contentDescription="Cân nặng" />
-
-                    <TextView
-                        android:id="@+id/txtFavoriteDogWeight"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="4dp"
-                        android:textColor="#71809B"
-                        android:textSize="14sp" />
-                </LinearLayout>
-
-                <!-- Height -->
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:gravity="center_vertical"
-                    android:orientation="horizontal">
-
-                    <ImageView
-                        android:layout_width="16dp"
-                        android:layout_height="16dp"
-                        android:src="@drawable/ic_height_ruler"
-                        android:contentDescription="Chiều cao" />
-
-                    <TextView
-                        android:id="@+id/txtFavoriteDogHeight"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="4dp"
-                        android:textColor="#71809B"
-                        android:textSize="14sp" />
-                </LinearLayout>
-
-            </LinearLayout>
         </LinearLayout>
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

@@ -33,6 +33,7 @@ sealed interface ResultUiState {
         val care: List<Pair<CareTip, DogCareTip>>,
         val relatedDogs: List<Dog>,
         val isFavorite: Boolean,
+        val candidateLabels: List<Pair<String, Int>> = emptyList(),
         val favoriteError: Boolean = false
     ) : ResultUiState
 }
@@ -97,7 +98,12 @@ class ResultViewModel(
                     traits = traits.await(),
                     care = care.await(),
                     relatedDogs = relatedDogs.await(),
-                    isFavorite = false
+                    isFavorite = false,
+                    candidateLabels = optionalDetails {
+                        recognition.candidates.mapNotNull { candidate ->
+                            dogRepository.getDogById(candidate.dogId)?.name?.let { it to candidate.confidence }
+                        }
+                    }.orEmpty()
                 )
                 favoriteObserver?.cancel()
                 favoriteObserver = viewModelScope.launch {

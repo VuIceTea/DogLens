@@ -1,6 +1,7 @@
 package com.example.doglens.data.repository
 
 import com.example.doglens.data.model.User
+import com.example.doglens.data.model.ProfileField
 import com.google.firebase.auth.FirebaseUser
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
@@ -14,5 +15,5 @@ interface UserRepository {
     suspend fun ensureUser(firebaseUser: FirebaseUser, registrationName: String? = null)
 
     // Cập nhật hồ sơ người dùng
-    suspend fun updateUser(user: User)
+    suspend fun updateProfile(uid: String, fields: Map<ProfileField, String>, avatarUrl: String?)
 }

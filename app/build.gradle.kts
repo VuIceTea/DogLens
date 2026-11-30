@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     id("com.google.gms.google-services")
@@ -19,11 +21,22 @@ android {
         val escapedUrl = recognitionUrl.replace("\\", "\\\\").replace("\"", "\\\"")
         buildConfigField("String", "DOG_RECOGNITION_API_URL", "\"$escapedUrl\"")
 
+        val localPremiumUrl = providers.fileContents(rootProject.layout.projectDirectory.file("local.properties"))
+            .asText.map { contents ->
+                Properties().apply { load(contents.reader()) }.getProperty("DOG_PREMIUM_API_URL", "")
+            }
+        val premiumUrl = providers.gradleProperty("DOG_PREMIUM_API_URL").orElse(localPremiumUrl).orElse("").get()
+        val escapedPremiumUrl = premiumUrl.replace("\\", "\\\\").replace("\"", "\\\"")
+        buildConfigField("String", "DOG_PREMIUM_API_URL", "\"$escapedPremiumUrl\"")
+
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     buildFeatures { buildConfig = true }
     androidResources { noCompress += "onnx" }
+    providers.gradleProperty("DOG_NATIVE_PREVIEW_ASSETS").orNull?.let { previewAssets ->
+        sourceSets.getByName("debug").assets.srcDir(previewAssets)
+    }
 
     buildTypes {
         release {

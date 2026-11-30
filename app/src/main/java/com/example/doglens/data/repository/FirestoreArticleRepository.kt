@@ -36,6 +36,15 @@ internal class FirestoreArticleRepository(
             it.publishedAt.split("/").asReversed().joinToString("")
         }.also { articles -> recentlyReadArticles = articles.associateBy { it.id } }
 
+    override suspend fun getArticlesByCategories(categoryIds: Set<String>): List<Article> =
+        categoryIds.chunked(30).flatMap { ids ->
+            readPublished(
+                catalog.db.collection("articles").whereIn("categoryId", ids),
+                "articles", { it.toArticle() }, ::publishedArticle,
+                include = { it.optString("categoryId") in ids }
+            )
+        }.sortedByDescending { it.publishedAt.split("/").asReversed().joinToString("") }
+
     override suspend fun getViewedArticles(): List<Article> {
         val views = account.collection("articleViews") ?: return emptyList()
         val viewed = views.orderBy("viewedAt", Query.Direction.DESCENDING).get().await().documents

@@ -1,6 +1,7 @@
 package com.example.doglens.data.remote
 
 import com.example.doglens.BuildConfig
+import com.example.doglens.data.model.BreedCandidate
 import com.example.doglens.data.repository.RecognitionFailedException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -23,7 +24,7 @@ internal class DogRecognitionApi {
         return url
     }
 
-    suspend fun recognize(bytes: ByteArray, mimeType: String, token: String): Pair<String, Int> =
+    suspend fun recognize(bytes: ByteArray, mimeType: String, token: String): List<BreedCandidate> =
         withContext(Dispatchers.IO) {
             val connection = endpoint().openConnection() as HttpURLConnection
             try {
@@ -37,6 +38,7 @@ internal class DogRecognitionApi {
                 connection.setRequestProperty("Authorization", "Bearer $token")
                 connection.setRequestProperty("Accept", "application/json")
                 connection.outputStream.use { it.write(bytes) }
+                if (connection.responseCode == 429) throw connection.readRecognitionLimit()
                 if (connection.responseCode == 422) {
                     val detail = connection.errorStream?.bufferedReader()?.use { reader ->
                         runCatching { JSONObject(reader.readText()).optString("detail") }.getOrNull()
@@ -49,8 +51,18 @@ internal class DogRecognitionApi {
                 require(confidence in 0..100) { "API trả về độ tin cậy không hợp lệ." }
                 val dogId = result.optString("dogId")
                 if (dogId.isBlank() || confidence < 60) throw RecognitionFailedException(dogDetected = true)
-                check(dogId.matches(Regex("[A-Za-z0-9_-]{1,100}"))) { "API trả về mã giống chó không hợp lệ." }
-                dogId to confidence
+                val idPattern = Regex("[A-Za-z0-9_-]{1,100}")
+                check(dogId.matches(idPattern)) { "API trả về mã giống chó không hợp lệ." }
+                val candidates = result.optJSONArray("candidates")
+                buildList {
+                    add(BreedCandidate(dogId, confidence))
+                    for (index in 0 until minOf(candidates?.length() ?: 0, 3)) {
+                        val candidate = candidates?.optJSONObject(index) ?: continue
+                        val id = candidate.optString("dogId")
+                        val score = candidate.optInt("confidence", -1)
+                        if (id.matches(idPattern) && score in 0..confidence) add(BreedCandidate(id, score))
+                    }
+                }.distinctBy { it.dogId }.sortedByDescending { it.confidence }.take(3)
             } finally {
                 connection.disconnect()
             }

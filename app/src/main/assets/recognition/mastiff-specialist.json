@@ -1,0 +1,8 @@
+{
+  "model": "mastiff-specialist.onnx",
+  "temperature": 0.41679316759109497,
+  "labels": [
+    "bernese_mountain_dog", "chow_chow", "great_pyrenees", "leonberger",
+    "newfoundland", "rottweiler", "saint_bernard", "tibetan_mastiff"
+  ]
+}

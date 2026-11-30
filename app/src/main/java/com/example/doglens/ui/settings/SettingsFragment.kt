@@ -90,11 +90,8 @@ class SettingsFragment : Fragment(R.layout.fragment_settings) {
     }
 
     private fun confirmDeleteAccount() {
-        val uid = FirebaseAuth.getInstance().currentUser?.uid
-        if (uid == null) {
-            Toast.makeText(requireContext(), "Bạn cần đăng nhập để xóa tài khoản.", Toast.LENGTH_SHORT).show()
-            return
-        }
+        if (!(requireActivity() as MainActivity).requireAccount()) return
+        val uid = FirebaseAuth.getInstance().currentUser?.uid ?: return
         if (!resources.getBoolean(R.bool.account_deletion_enabled)) {
             AlertDialog.Builder(requireContext())
                 .setTitle("Xóa tài khoản")

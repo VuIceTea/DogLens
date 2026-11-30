@@ -98,76 +98,197 @@
                 </FrameLayout>
             </LinearLayout>
 
+            <LinearLayout
+                android:id="@+id/premiumSkeleton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:contentDescription="@string/premium_loading_plans"
+                android:importantForAccessibility="yes"
+                android:orientation="vertical">
+
+                <View
+                    android:layout_width="132dp"
+                    android:layout_height="18dp"
+                    android:layout_marginBottom="4dp"
+                    android:background="@drawable/bg_popular_dog_skeleton" />
+
+                <include layout="@layout/item_premium_plan_skeleton" />
+                <include layout="@layout/item_premium_plan_skeleton" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/premiumCurrentCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_notification_unread"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/PremiumDescription"
+                    android:text="@string/premium_current_label"
+                    android:textColor="#075CB4" />
+
+                <TextView
+                    android:id="@+id/premiumCurrentPlan"
+                    style="@style/PremiumHeading"
+                    android:layout_marginTop="3dp" />
+
+                <TextView
+                    android:id="@+id/premiumCurrentExpiry"
+                    style="@style/PremiumDescription"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+
             <TextView
+                android:id="@+id/premiumPlansHeading"
                 style="@style/PremiumHeading"
-                android:layout_marginTop="18dp"
-                android:layout_marginBottom="8dp"
-                android:text="@string/premium_plans" />
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="3dp"
+                android:text="@string/premium_plans"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/premiumFreeQuota"
+                style="@style/PremiumDescription"
+                android:layout_marginTop="3dp"
+                android:visibility="gone" />
 
             <LinearLayout
                 android:id="@+id/premiumPlanMonthly"
-                style="@style/PremiumPlan">
+                style="@style/PremiumPlan"
+                android:visibility="gone">
 
-                <ImageView
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:contentDescription="@null"
-                    android:src="@drawable/ic_premium_month_outline" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
 
-                <LinearLayout style="@style/PremiumPlanText">
-                    <TextView
-                        style="@style/PremiumRowTitle"
-                        android:text="@string/premium_monthly" />
-                    <TextView
-                        android:id="@+id/premiumPriceMonthly"
-                        style="@style/PremiumDescription"
-                        android:layout_marginTop="3dp" />
+                    <ImageView
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_premium_month_outline" />
+
+                    <LinearLayout style="@style/PremiumPlanText">
+                        <TextView
+                            style="@style/PremiumRowTitle"
+                            android:text="@string/premium_monthly" />
+                        <TextView
+                            android:id="@+id/premiumPriceMonthly"
+                            style="@style/PremiumDescription"
+                            android:layout_marginTop="3dp" />
+                    </LinearLayout>
+
                 </LinearLayout>
 
-                <RadioButton
-                    android:id="@+id/premiumRadioMonthly"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:clickable="false"
-                    android:focusable="false"
-                    android:importantForAccessibility="no"
-                    app:buttonTint="#0873E5" />
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="8dp"
+                    android:background="#C9DBEE"
+                    android:importantForAccessibility="no" />
+
+                <TextView
+                    android:id="@+id/premiumBenefitsMonthly"
+                    style="@style/PremiumBenefit"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    android:id="@+id/premiumMonthlyQuota"
+                    style="@style/PremiumBenefit"
+                    android:visibility="gone" />
+
+                <TextView
+                    style="@style/PremiumBenefit"
+                    android:text="@string/premium_monthly_detail" />
+
+                <TextView
+                    android:id="@+id/premiumMonthlyUpfront"
+                    style="@style/PremiumBenefit"
+                    android:text="@string/premium_monthly_upfront"
+                    android:visibility="gone" />
+
+                <TextView
+                    style="@style/PremiumBenefit"
+                    android:text="@string/premium_monthly_upgrade_benefit" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPremiumCheckoutMonthly"
+                    style="@style/PremiumPlanAction"
+                    android:text="@string/premium_buy_month" />
             </LinearLayout>
 
             <LinearLayout
                 android:id="@+id/premiumPlanYearly"
-                style="@style/PremiumPlan">
+                style="@style/PremiumPlan"
+                android:visibility="gone">
 
-                <ImageView
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:contentDescription="@null"
-                    android:src="@drawable/ic_premium_year_outline" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
 
-                <LinearLayout style="@style/PremiumPlanText">
-                    <TextView
-                        style="@style/PremiumRowTitle"
-                        android:text="@string/premium_yearly" />
-                    <TextView
-                        android:id="@+id/premiumPriceYearly"
-                        style="@style/PremiumDescription"
-                        android:layout_marginTop="3dp" />
+                    <ImageView
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_premium_year_outline" />
+
+                    <LinearLayout style="@style/PremiumPlanText">
+                        <TextView
+                            style="@style/PremiumRowTitle"
+                            android:text="@string/premium_yearly" />
+                        <TextView
+                            android:id="@+id/premiumPriceYearly"
+                            style="@style/PremiumDescription"
+                            android:layout_marginTop="3dp" />
+                    </LinearLayout>
+
                 </LinearLayout>
 
-                <RadioButton
-                    android:id="@+id/premiumRadioYearly"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:clickable="false"
-                    android:focusable="false"
-                    android:importantForAccessibility="no"
-                    app:buttonTint="#0873E5" />
-            </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="8dp"
+                    android:background="#C9DBEE"
+                    android:importantForAccessibility="no" />
 
-            <TextView
-                style="@style/PremiumDescription"
-                android:layout_marginTop="10dp"
-                android:text="@string/premium_sandbox_note" />
+                <TextView
+                    android:id="@+id/premiumBenefitsYearly"
+                    style="@style/PremiumBenefit"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    android:id="@+id/premiumYearlyQuota"
+                    style="@style/PremiumBenefit"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/premiumYearlySavings"
+                    style="@style/PremiumBenefit"
+                    android:visibility="gone" />
+
+                <TextView
+                    style="@style/PremiumBenefit"
+                    android:text="@string/premium_yearly_detail" />
+
+                <TextView
+                    android:id="@+id/premiumUpgradeBenefit"
+                    style="@style/PremiumBenefit"
+                    android:text="@string/premium_upgrade_detail"
+                    android:visibility="gone" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPremiumCheckoutYearly"
+                    style="@style/PremiumPlanAction"
+                    android:text="@string/premium_buy_year" />
+            </LinearLayout>
 
             <TextView
                 android:id="@+id/tvPremiumStatus"
@@ -180,29 +301,14 @@
                 android:visibility="gone" />
 
             <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnPremiumCheckout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:minHeight="52dp"
-                android:maxLines="2"
-                android:paddingVertical="8dp"
-                android:text="@string/premium_checkout"
-                android:textAllCaps="false"
-                android:textColor="@android:color/white"
-                android:textSize="16sp"
-                app:backgroundTint="#0873E5"
-                app:cornerRadius="16dp" />
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnPremiumRefresh"
+                android:id="@+id/btnPremiumRetry"
                 style="@style/Widget.Material3.Button.TextButton"
-                android:layout_width="match_parent"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:minHeight="48dp"
-                android:text="@string/premium_refresh"
-                android:textAllCaps="false"
-                android:textColor="#0873E5" />
+                android:layout_gravity="center_horizontal"
+                android:text="@string/premium_retry"
+                android:visibility="gone" />
+
         </LinearLayout>
     </ScrollView>
 </LinearLayout>

@@ -42,7 +42,7 @@
 
 - Create or sign in to an account, request a password reset, and edit a profile.
 - Manage notification preferences and account settings.
-- View monthly and yearly Premium plans and open the VNPAY sandbox checkout when configured.
+- View monthly and yearly Premium plans and open the SePay Sandbox checkout in the app when configured.
 
 ## 🛠️ Technology & Architecture
 
@@ -183,7 +183,7 @@ Open the project in Android Studio, let Gradle Sync finish, select a device, and
 #### 4. Configure optional services
 
 - **Recognition API** — Set the Gradle property `DOG_RECOGNITION_API_URL` when using the optional service. [Recognition backend setup](recognition_backend/README.md)
-- **Premium** — Configure the VNPAY sandbox credentials on Firebase Cloud Functions for payment testing.
+- **Premium** — [Test SePay Sandbox over HTTPS](functions/SEPAY_SANDBOX.md).
 
 ## 📁 Project Structure
 

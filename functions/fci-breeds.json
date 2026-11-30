@@ -1,0 +1,3819 @@
+[
+  {
+    "number": 1,
+    "name": "English Pointer",
+    "status": "definitive",
+    "group": 7,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/ENGLISH-POINTER-1.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/001g07-en.pdf"
+  },
+  {
+    "number": 2,
+    "name": "English Setter",
+    "status": "definitive",
+    "group": 7,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/ENGLISH-SETTER-2.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/002g07-en.pdf"
+  },
+  {
+    "number": 3,
+    "name": "Kerry Blue Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Ireland",
+    "url": "https://www.fci.be/en/nomenclature/KERRY-BLUE-TERRIER-3.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/003g03-en.pdf"
+  },
+  {
+    "number": 4,
+    "name": "Cairn Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/CAIRN-TERRIER-4.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/004g03-en.pdf"
+  },
+  {
+    "number": 5,
+    "name": "English Cocker Spaniel",
+    "status": "definitive",
+    "group": 8,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/ENGLISH-COCKER-SPANIEL-5.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/005g08-en.pdf"
+  },
+  {
+    "number": 6,
+    "name": "Gordon Setter",
+    "status": "definitive",
+    "group": 7,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/GORDON-SETTER-6.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/006g07-en.pdf"
+  },
+  {
+    "number": 7,
+    "name": "Airedale Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/AIREDALE-TERRIER-7.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/007g03-en.pdf"
+  },
+  {
+    "number": 8,
+    "name": "Australian Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Australia",
+    "url": "https://www.fci.be/en/nomenclature/AUSTRALIAN-TERRIER-8.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/008g03-en.pdf"
+  },
+  {
+    "number": 9,
+    "name": "Bedlington Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/BEDLINGTON-TERRIER-9.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/009g03-en.pdf"
+  },
+  {
+    "number": 10,
+    "name": "Border Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/BORDER-TERRIER-10.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/010g03-en.pdf"
+  },
+  {
+    "number": 11,
+    "name": "Bull Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/BULL-TERRIER-11.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/011g03-en.pdf"
+  },
+  {
+    "number": 12,
+    "name": "Fox Terrier (Smooth)",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/FOX-TERRIER-SMOOTH-12.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/012g03-en.pdf"
+  },
+  {
+    "number": 13,
+    "name": "English Toy Terrier (Black &Tan)",
+    "aliases": [
+      "English Toy Terrier"
+    ],
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/ENGLISH-TOY-TERRIER-BLACK-TAN-13.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/013g03-en.pdf"
+  },
+  {
+    "number": 14,
+    "name": "Swedish Vallhund",
+    "aliases": [
+      "Västgötaspets"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Sweden",
+    "url": "https://www.fci.be/en/nomenclature/SWEDISH-VALLHUND-14.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/014g05-en.pdf"
+  },
+  {
+    "number": 15,
+    "name": "Belgian Shepherd Dog",
+    "aliases": [
+      "Chien De Berger Belge"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Belgium",
+    "url": "https://www.fci.be/en/nomenclature/BELGIAN-SHEPHERD-DOG-15.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/015g01-en.pdf"
+  },
+  {
+    "number": 16,
+    "name": "Old English Sheepdog",
+    "status": "definitive",
+    "group": 1,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/OLD-ENGLISH-SHEEPDOG-16.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/016g01-en.pdf"
+  },
+  {
+    "number": 17,
+    "name": "Griffon Nivernais",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/GRIFFON-NIVERNAIS-17.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/017g06-en.pdf"
+  },
+  {
+    "number": 19,
+    "name": "Briquet Griffon Vendeen",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BRIQUET-GRIFFON-VENDEEN-19.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/019g06-en.pdf"
+  },
+  {
+    "number": 20,
+    "name": "Ariegeois",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/ARIEGEOIS-20.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/020g06-en.pdf"
+  },
+  {
+    "number": 21,
+    "name": "Gascon Saintongeois",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/GASCON-SAINTONGEOIS-21.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/021g06-en.pdf"
+  },
+  {
+    "number": 22,
+    "name": "Great Gascony Blue",
+    "aliases": [
+      "Grand Bleu De Gascogne"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/GREAT-GASCONY-BLUE-22.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/022g06-en.pdf"
+  },
+  {
+    "number": 24,
+    "name": "Poitevin",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/POITEVIN-24.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/024g06-en.pdf"
+  },
+  {
+    "number": 25,
+    "name": "Billy",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BILLY-25.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/025g06-en.pdf"
+  },
+  {
+    "number": 28,
+    "name": "Artois Hound",
+    "aliases": [
+      "Chien D'Artois"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/ARTOIS-HOUND-28.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/028g06-en.pdf"
+  },
+  {
+    "number": 30,
+    "name": "Porcelaine",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/PORCELAINE-30.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/030g06-en.pdf"
+  },
+  {
+    "number": 31,
+    "name": "Small Blue Gascony",
+    "aliases": [
+      "Petit Bleu De Gascogne"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/SMALL-BLUE-GASCONY-31.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/031g06-en.pdf"
+  },
+  {
+    "number": 32,
+    "name": "Blue Gascony Griffon",
+    "aliases": [
+      "Griffon Bleu De Gascogne"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-GRIFFON-32.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/032g06-en.pdf"
+  },
+  {
+    "number": 33,
+    "name": "Grand Basset Griffon Vendeen",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/GRAND-BASSET-GRIFFON-VENDEEN-33.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/033g06-en.pdf"
+  },
+  {
+    "number": 34,
+    "name": "Norman Artesien Basset",
+    "aliases": [
+      "Basset Artesien Normand"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/NORMAN-ARTESIEN-BASSET-34.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/034g06-en.pdf"
+  },
+  {
+    "number": 35,
+    "name": "Blue Gascony Basset",
+    "aliases": [
+      "Basset Bleu De Gascogne"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-BASSET-35.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/035g06-en.pdf"
+  },
+  {
+    "number": 36,
+    "name": "Basset Fauve De Bretagne",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BASSET-FAUVE-DE-BRETAGNE-36.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/036g06-en.pdf"
+  },
+  {
+    "number": 37,
+    "name": "Portuguese Water Dog",
+    "aliases": [
+      "Cão De Água Português"
+    ],
+    "status": "definitive",
+    "group": 8,
+    "country": "Portugal",
+    "url": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/037g08-en.pdf"
+  },
+  {
+    "number": 38,
+    "name": "Welsh Corgi (Cardigan)",
+    "status": "definitive",
+    "group": 1,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/WELSH-CORGI-CARDIGAN-38.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/038g01-en.pdf"
+  },
+  {
+    "number": 39,
+    "name": "Welsh Corgi (Pembroke)",
+    "status": "definitive",
+    "group": 1,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/WELSH-CORGI-PEMBROKE-39.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/039g01-en.pdf"
+  },
+  {
+    "number": 40,
+    "name": "Irish Soft Coated Wheaten Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Ireland",
+    "url": "https://www.fci.be/en/nomenclature/IRISH-SOFT-COATED-WHEATEN-TERRIER-40.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/040g03-en.pdf"
+  },
+  {
+    "number": 41,
+    "name": "Yugoslavian Shepherd Dog - Sharplanina",
+    "aliases": [
+      "Jugoslovenski Ovcarski Pas-Sarplaninac"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "North Macedonia, Serbia",
+    "url": "https://www.fci.be/en/nomenclature/YUGOSLAVIAN-SHEPHERD-DOG-SHARPLANINA-41.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/041g02-en.pdf"
+  },
+  {
+    "number": 42,
+    "name": "Jämthund",
+    "status": "definitive",
+    "group": 5,
+    "country": "Sweden",
+    "url": "https://www.fci.be/en/nomenclature/JAMTHUND-42.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/042g05-en.pdf"
+  },
+  {
+    "number": 43,
+    "name": "Basenji",
+    "status": "definitive",
+    "group": 5,
+    "country": "Central Africa",
+    "url": "https://www.fci.be/en/nomenclature/BASENJI-43.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/043g05-en.pdf"
+  },
+  {
+    "number": 44,
+    "name": "Beauce Sheepdog",
+    "aliases": [
+      "Berger De Beauce"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BEAUCE-SHEEPDOG-44.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/044g01-en.pdf"
+  },
+  {
+    "number": 45,
+    "name": "Bernese Mountain Dog",
+    "aliases": [
+      "Berner Sennenhund"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Switzerland",
+    "url": "https://www.fci.be/en/nomenclature/BERNESE-MOUNTAIN-DOG-45.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/045g02-en.pdf"
+  },
+  {
+    "number": 46,
+    "name": "Appenzell Cattle Dog",
+    "aliases": [
+      "Appenzeller Sennenhund"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Switzerland",
+    "url": "https://www.fci.be/en/nomenclature/APPENZELL-CATTLE-DOG-46.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/046g02-en.pdf"
+  },
+  {
+    "number": 47,
+    "name": "Entlebuch Cattle Dog",
+    "aliases": [
+      "Entlebucher Sennenhund"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Switzerland",
+    "url": "https://www.fci.be/en/nomenclature/ENTLEBUCH-CATTLE-DOG-47.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/047g02-en.pdf"
+  },
+  {
+    "number": 48,
+    "name": "Karelian Bear Dog",
+    "aliases": [
+      "Karjalankarhukoira"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Finland",
+    "url": "https://www.fci.be/en/nomenclature/KARELIAN-BEAR-DOG-48.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/048g05-en.pdf"
+  },
+  {
+    "number": 49,
+    "name": "Finnish Spitz",
+    "aliases": [
+      "Suomenpystykorva"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Finland",
+    "url": "https://www.fci.be/en/nomenclature/FINNISH-SPITZ-49.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/049g05-en.pdf"
+  },
+  {
+    "number": 50,
+    "name": "Newfoundland",
+    "status": "definitive",
+    "group": 2,
+    "country": "Canada",
+    "url": "https://www.fci.be/en/nomenclature/NEWFOUNDLAND-50.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/050g02-en.pdf"
+  },
+  {
+    "number": 51,
+    "name": "Finnish Hound",
+    "aliases": [
+      "Suomenajokoira"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Finland",
+    "url": "https://www.fci.be/en/nomenclature/FINNISH-HOUND-51.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/051g06-en.pdf"
+  },
+  {
+    "number": 52,
+    "name": "Polish Hound",
+    "aliases": [
+      "Ogar Polski"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Poland",
+    "url": "https://www.fci.be/en/nomenclature/POLISH-HOUND-52.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/052g06-en.pdf"
+  },
+  {
+    "number": 53,
+    "name": "Komondor",
+    "status": "definitive",
+    "group": 1,
+    "country": "Hungary",
+    "url": "https://www.fci.be/en/nomenclature/KOMONDOR-53.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/053g01-en.pdf"
+  },
+  {
+    "number": 54,
+    "name": "Kuvasz",
+    "status": "definitive",
+    "group": 1,
+    "country": "Hungary",
+    "url": "https://www.fci.be/en/nomenclature/KUVASZ-54.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/054g01-en.pdf"
+  },
+  {
+    "number": 55,
+    "name": "Puli",
+    "status": "definitive",
+    "group": 1,
+    "country": "Hungary",
+    "url": "https://www.fci.be/en/nomenclature/PULI-55.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/055g01-en.pdf"
+  },
+  {
+    "number": 56,
+    "name": "Pumi",
+    "status": "definitive",
+    "group": 1,
+    "country": "Hungary",
+    "url": "https://www.fci.be/en/nomenclature/PUMI-56.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/056g01-en.pdf"
+  },
+  {
+    "number": 57,
+    "name": "Hungarian Short-Haired Pointer (Vizsla)",
+    "aliases": [
+      "Rövidszörü Magyar Vizsla"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Hungary",
+    "url": "https://www.fci.be/en/nomenclature/HUNGARIAN-SHORT-HAIRED-POINTER-VIZSLA-57.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/057g07-en.pdf"
+  },
+  {
+    "number": 58,
+    "name": "Great Swiss Mountain Dog",
+    "aliases": [
+      "Grosser Schweizer Sennenhund"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Switzerland",
+    "url": "https://www.fci.be/en/nomenclature/GREAT-SWISS-MOUNTAIN-DOG-58.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/058g02-en.pdf"
+  },
+  {
+    "number": 59,
+    "name": "Swiss Hound",
+    "aliases": [
+      "Schweizer Laufhund - Chien Courant Suisse"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Switzerland",
+    "url": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/059g06-en.pdf"
+  },
+  {
+    "number": 60,
+    "name": "Small Swiss Hound",
+    "aliases": [
+      "Schweizer Niederlaufhund"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Switzerland",
+    "url": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/060g06-en.pdf"
+  },
+  {
+    "number": 61,
+    "name": "St. Bernard",
+    "aliases": [
+      "St.Bernhardshund - Bernhardiner"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Switzerland",
+    "url": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/061g02-en.pdf"
+  },
+  {
+    "number": 62,
+    "name": "Coarse-Haired Styrian Hound",
+    "aliases": [
+      "Steirische Rauhhaarbracke"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Austria",
+    "url": "https://www.fci.be/en/nomenclature/COARSE-HAIRED-STYRIAN-HOUND-62.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/062g06-en.pdf"
+  },
+  {
+    "number": 63,
+    "name": "Austrian Black And Tan Hound",
+    "aliases": [
+      "Brandlbracke - (Vieräugl)"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Austria",
+    "url": "https://www.fci.be/en/nomenclature/AUSTRIAN-BLACK-AND-TAN-HOUND-63.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/063g06-en.pdf"
+  },
+  {
+    "number": 64,
+    "name": "Austrian Pinscher",
+    "aliases": [
+      "Österreichischer Pinscher"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Austria",
+    "url": "https://www.fci.be/en/nomenclature/AUSTRIAN-PINSCHER-64.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/064g02-en.pdf"
+  },
+  {
+    "number": 65,
+    "name": "Maltese",
+    "status": "definitive",
+    "group": 9,
+    "country": "Central Mediterranean Basin",
+    "url": "https://www.fci.be/en/nomenclature/MALTESE-65.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/065g09-en.pdf"
+  },
+  {
+    "number": 66,
+    "name": "Fawn Brittany Griffon",
+    "aliases": [
+      "Griffon Fauve De Bretagne"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/FAWN-BRITTANY-GRIFFON-66.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/066g06-en.pdf"
+  },
+  {
+    "number": 67,
+    "name": "Petit Basset Griffon Vendeen",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/PETIT-BASSET-GRIFFON-VENDEEN-67.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/067g06-en.pdf"
+  },
+  {
+    "number": 68,
+    "name": "Tyrolean Hound",
+    "aliases": [
+      "Tiroler Bracke"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Austria",
+    "url": "https://www.fci.be/en/nomenclature/TYROLEAN-HOUND-68.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/068g06-en.pdf"
+  },
+  {
+    "number": 70,
+    "name": "Lakeland Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/LAKELAND-TERRIER-70.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/070g03-en.pdf"
+  },
+  {
+    "number": 71,
+    "name": "Manchester Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/MANCHESTER-TERRIER-71.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/071g03-en.pdf"
+  },
+  {
+    "number": 72,
+    "name": "Norwich Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/NORWICH-TERRIER-72.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/072g03-en.pdf"
+  },
+  {
+    "number": 73,
+    "name": "Scottish Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/SCOTTISH-TERRIER-73.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/073g03-en.pdf"
+  },
+  {
+    "number": 74,
+    "name": "Sealyham Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/SEALYHAM-TERRIER-74.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/074g03-en.pdf"
+  },
+  {
+    "number": 75,
+    "name": "Skye Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/SKYE-TERRIER-75.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/075g03-en.pdf"
+  },
+  {
+    "number": 76,
+    "name": "Staffordshire Bull Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/STAFFORDSHIRE-BULL-TERRIER-76.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/076g03-en.pdf"
+  },
+  {
+    "number": 77,
+    "name": "Continental Toy Spaniel",
+    "aliases": [
+      "Epagneul Nain Continental"
+    ],
+    "status": "definitive",
+    "group": 9,
+    "country": "Belgium, France",
+    "url": "https://www.fci.be/en/nomenclature/CONTINENTAL-TOY-SPANIEL-77.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/077g09-en.pdf"
+  },
+  {
+    "number": 78,
+    "name": "Welsh Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/WELSH-TERRIER-78.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/078g03-en.pdf"
+  },
+  {
+    "number": 80,
+    "name": "Griffon Bruxellois",
+    "status": "definitive",
+    "group": 9,
+    "country": "Belgium",
+    "url": "https://www.fci.be/en/nomenclature/GRIFFON-BRUXELLOIS-80.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/080g09-en.pdf"
+  },
+  {
+    "number": 81,
+    "name": "Griffon Belge",
+    "status": "definitive",
+    "group": 9,
+    "country": "Belgium",
+    "url": "https://www.fci.be/en/nomenclature/GRIFFON-BELGE-81.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/081g09-en.pdf"
+  },
+  {
+    "number": 82,
+    "name": "Petit Brabançon",
+    "status": "definitive",
+    "group": 9,
+    "country": "Belgium",
+    "url": "https://www.fci.be/en/nomenclature/PETIT-BRABANCON-82.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/082g09-en.pdf"
+  },
+  {
+    "number": 83,
+    "name": "Schipperke",
+    "status": "definitive",
+    "group": 1,
+    "country": "Belgium",
+    "url": "https://www.fci.be/en/nomenclature/SCHIPPERKE-83.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/083g01-en.pdf"
+  },
+  {
+    "number": 84,
+    "name": "Bloodhound",
+    "aliases": [
+      "Chien De Saint Hubert"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Belgium",
+    "url": "https://www.fci.be/en/nomenclature/BLOODHOUND-84.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/084g06-en.pdf"
+  },
+  {
+    "number": 85,
+    "name": "West Highland White Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/WEST-HIGHLAND-WHITE-TERRIER-85.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/085g03-en.pdf"
+  },
+  {
+    "number": 86,
+    "name": "Yorkshire Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/YORKSHIRE-TERRIER-86.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/086g03-en.pdf"
+  },
+  {
+    "number": 87,
+    "name": "Catalan Sheepdog",
+    "aliases": [
+      "Gos D'Atura Català"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/CATALAN-SHEEPDOG-87.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/087g01-en.pdf"
+  },
+  {
+    "number": 88,
+    "name": "Shetland Sheepdog",
+    "status": "definitive",
+    "group": 1,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/SHETLAND-SHEEPDOG-88.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/088g01-en.pdf"
+  },
+  {
+    "number": 89,
+    "name": "Ibizan Podenco",
+    "aliases": [
+      "Podenco Ibicenco"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/089g05-en.pdf"
+  },
+  {
+    "number": 90,
+    "name": "Burgos Pointing Dog",
+    "aliases": [
+      "Perdiguero De Burgos"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/BURGOS-POINTING-DOG-90.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/090g07-en.pdf"
+  },
+  {
+    "number": 91,
+    "name": "Spanish Mastiff",
+    "aliases": [
+      "Mastín Español"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/SPANISH-MASTIFF-91.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/091g02-en.pdf"
+  },
+  {
+    "number": 92,
+    "name": "Pyrenean Mastiff",
+    "aliases": [
+      "Mastín Del Pirineo"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/PYRENEAN-MASTIFF-92.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/092g02-en.pdf"
+  },
+  {
+    "number": 93,
+    "name": "Portuguese Sheepdog",
+    "aliases": [
+      "Cão Da Serra De Aires"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Portugal",
+    "url": "https://www.fci.be/en/nomenclature/PORTUGUESE-SHEEPDOG-93.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/093g01-en.pdf"
+  },
+  {
+    "number": 94,
+    "name": "Portuguese Warren Hound-Portuguese Podengo",
+    "aliases": [
+      "Podengo Português"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Portugal",
+    "url": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/094g05-en.pdf"
+  },
+  {
+    "number": 95,
+    "name": "Brittany Spaniel",
+    "aliases": [
+      "Epagneul Breton"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BRITTANY-SPANIEL-95.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/095g07-en.pdf"
+  },
+  {
+    "number": 96,
+    "name": "Rafeiro Of Alentejo",
+    "aliases": [
+      "Rafeiro Do Alentejo"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Portugal",
+    "url": "https://www.fci.be/en/nomenclature/RAFEIRO-OF-ALENTEJO-96.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/096g02-en.pdf"
+  },
+  {
+    "number": 97,
+    "name": "German Spitz",
+    "aliases": [
+      "Deutscher Spitz"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/GERMAN-SPITZ-97.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/097g05-en.pdf"
+  },
+  {
+    "number": 98,
+    "name": "German Wire- Haired Pointing Dog",
+    "aliases": [
+      "Deutsch Drahthaar"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/GERMAN-WIRE-HAIRED-POINTING-DOG-98.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/098g07-en.pdf"
+  },
+  {
+    "number": 99,
+    "name": "Weimaraner",
+    "status": "definitive",
+    "group": 7,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/099g07-en.pdf"
+  },
+  {
+    "number": 100,
+    "name": "Westphalian Dachsbracke",
+    "aliases": [
+      "Westfälische Dachsbracke"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/WESTPHALIAN-DACHSBRACKE-100.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/100g06-en.pdf"
+  },
+  {
+    "number": 101,
+    "name": "French Bulldog",
+    "aliases": [
+      "Bouledogue Français"
+    ],
+    "status": "definitive",
+    "group": 9,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/FRENCH-BULLDOG-101.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/101g09-en.pdf"
+  },
+  {
+    "number": 102,
+    "name": "Kleiner Münsterländer",
+    "status": "definitive",
+    "group": 7,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/KLEINER-MUNSTERLANDER-102.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/102g07-en.pdf"
+  },
+  {
+    "number": 103,
+    "name": "German Hunting Terrier",
+    "aliases": [
+      "Deutscher Jagdterrier"
+    ],
+    "status": "definitive",
+    "group": 3,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/GERMAN-HUNTING-TERRIER-103.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/103g03-en.pdf"
+  },
+  {
+    "number": 104,
+    "name": "German Spaniel",
+    "aliases": [
+      "Deutscher Wachtelhund"
+    ],
+    "status": "definitive",
+    "group": 8,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/GERMAN-SPANIEL-104.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/104g08-en.pdf"
+  },
+  {
+    "number": 105,
+    "name": "French Water Dog",
+    "aliases": [
+      "Barbet"
+    ],
+    "status": "definitive",
+    "group": 8,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/FRENCH-WATER-DOG-105.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/105g08-en.pdf"
+  },
+  {
+    "number": 106,
+    "name": "Blue Picardy Spaniel",
+    "aliases": [
+      "Epagneul Bleu De Picardie"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BLUE-PICARDY-SPANIEL-106.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/106g07-en.pdf"
+  },
+  {
+    "number": 107,
+    "name": "Wire-Haired Pointing Griffon Korthals",
+    "aliases": [
+      "Griffon A Poil Dur Korthals"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/WIRE-HAIRED-POINTING-GRIFFON-KORTHALS-107.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/107g07-en.pdf"
+  },
+  {
+    "number": 108,
+    "name": "Picardy Spaniel",
+    "aliases": [
+      "Epagneul Picard"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/PICARDY-SPANIEL-108.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/108g07-en.pdf"
+  },
+  {
+    "number": 109,
+    "name": "Clumber Spaniel",
+    "status": "definitive",
+    "group": 8,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/CLUMBER-SPANIEL-109.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/109g08-en.pdf"
+  },
+  {
+    "number": 110,
+    "name": "Curly Coated Retriever",
+    "status": "definitive",
+    "group": 8,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/CURLY-COATED-RETRIEVER-110.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/110g08-en.pdf"
+  },
+  {
+    "number": 111,
+    "name": "Golden Retriever",
+    "status": "definitive",
+    "group": 8,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/GOLDEN-RETRIEVER-111.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/111g08-en.pdf"
+  },
+  {
+    "number": 113,
+    "name": "Briard",
+    "aliases": [
+      "Berger De Brie"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BRIARD-113.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/113g01-en.pdf"
+  },
+  {
+    "number": 114,
+    "name": "Pont-Audemer Spaniel",
+    "aliases": [
+      "Epagneul De Pont-Audemer"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/PONT-AUDEMER-SPANIEL-114.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/114g07-en.pdf"
+  },
+  {
+    "number": 115,
+    "name": "Saint Germain Pointer",
+    "aliases": [
+      "Braque Saint-Germain"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/SAINT-GERMAIN-POINTER-115.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/115g07-en.pdf"
+  },
+  {
+    "number": 116,
+    "name": "Dogue De Bordeaux",
+    "status": "definitive",
+    "group": 2,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/DOGUE-DE-BORDEAUX-116.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/116g02-en.pdf"
+  },
+  {
+    "number": 117,
+    "name": "Deutsch Langhaar",
+    "status": "definitive",
+    "group": 7,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/DEUTSCH-LANGHAAR-117.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/117g07-en.pdf"
+  },
+  {
+    "number": 118,
+    "name": "Large Munsterlander",
+    "aliases": [
+      "Grosser Münsterländer Vorstehhund"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/LARGE-MUNSTERLANDER-118.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/118g07-en.pdf"
+  },
+  {
+    "number": 119,
+    "name": "German Short- Haired Pointing Dog",
+    "aliases": [
+      "Deutsch Kurzhaar"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/GERMAN-SHORT-HAIRED-POINTING-DOG-119.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/119g07-en.pdf"
+  },
+  {
+    "number": 120,
+    "name": "Irish Red Setter",
+    "status": "definitive",
+    "group": 7,
+    "country": "Ireland",
+    "url": "https://www.fci.be/en/nomenclature/IRISH-RED-SETTER-120.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/120g07-en.pdf"
+  },
+  {
+    "number": 121,
+    "name": "Flat Coated Retriever",
+    "status": "definitive",
+    "group": 8,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/FLAT-COATED-RETRIEVER-121.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/121g08-en.pdf"
+  },
+  {
+    "number": 122,
+    "name": "Labrador Retriever",
+    "status": "definitive",
+    "group": 8,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/LABRADOR-RETRIEVER-122.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/122g08-en.pdf"
+  },
+  {
+    "number": 123,
+    "name": "Field Spaniel",
+    "status": "definitive",
+    "group": 8,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/FIELD-SPANIEL-123.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/123g08-en.pdf"
+  },
+  {
+    "number": 124,
+    "name": "Irish Water Spaniel",
+    "status": "definitive",
+    "group": 8,
+    "country": "Ireland",
+    "url": "https://www.fci.be/en/nomenclature/IRISH-WATER-SPANIEL-124.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/124g08-en.pdf"
+  },
+  {
+    "number": 125,
+    "name": "English Springer Spaniel",
+    "status": "definitive",
+    "group": 8,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/ENGLISH-SPRINGER-SPANIEL-125.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/125g08-en.pdf"
+  },
+  {
+    "number": 126,
+    "name": "Welsh Springer Spaniel",
+    "status": "definitive",
+    "group": 8,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/WELSH-SPRINGER-SPANIEL-126.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/126g08-en.pdf"
+  },
+  {
+    "number": 127,
+    "name": "Sussex Spaniel",
+    "status": "definitive",
+    "group": 8,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/SUSSEX-SPANIEL-127.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/127g08-en.pdf"
+  },
+  {
+    "number": 128,
+    "name": "King Charles Spaniel",
+    "status": "definitive",
+    "group": 9,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/KING-CHARLES-SPANIEL-128.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/128g09-en.pdf"
+  },
+  {
+    "number": 129,
+    "name": "Smålandsstövare",
+    "status": "definitive",
+    "group": 6,
+    "country": "Sweden",
+    "url": "https://www.fci.be/en/nomenclature/SMALANDSSTOVARE-129.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/129g06-en.pdf"
+  },
+  {
+    "number": 130,
+    "name": "Drever",
+    "status": "definitive",
+    "group": 6,
+    "country": "Sweden",
+    "url": "https://www.fci.be/en/nomenclature/DREVER-130.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/130g06-en.pdf"
+  },
+  {
+    "number": 131,
+    "name": "Schillerstövare",
+    "status": "definitive",
+    "group": 6,
+    "country": "Sweden",
+    "url": "https://www.fci.be/en/nomenclature/SCHILLERSTOVARE-131.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/131g06-en.pdf"
+  },
+  {
+    "number": 132,
+    "name": "Hamiltonstövare",
+    "status": "definitive",
+    "group": 6,
+    "country": "Sweden",
+    "url": "https://www.fci.be/en/nomenclature/HAMILTONSTOVARE-132.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/132g06-en.pdf"
+  },
+  {
+    "number": 133,
+    "name": "French Pointing Dog - Gascogne Type",
+    "aliases": [
+      "Braque Français - Type Gascogne"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-GASCOGNE-TYPE-133.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/133g07-en.pdf"
+  },
+  {
+    "number": 134,
+    "name": "French Pointing Dog - Pyrenean Type",
+    "aliases": [
+      "Braque Français - Type Pyrenees"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-PYRENEAN-TYPE-134.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/134g07-en.pdf"
+  },
+  {
+    "number": 135,
+    "name": "Swedish Lapphund",
+    "aliases": [
+      "Svensk Lapphund"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Sweden",
+    "url": "https://www.fci.be/en/nomenclature/SWEDISH-LAPPHUND-135.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/135g05-en.pdf"
+  },
+  {
+    "number": 136,
+    "name": "Cavalier King Charles Spaniel",
+    "status": "definitive",
+    "group": 9,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/CAVALIER-KING-CHARLES-SPANIEL-136.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/136g09-en.pdf"
+  },
+  {
+    "number": 137,
+    "name": "Pyrenean Mountain Dog",
+    "aliases": [
+      "Chien De Montagne Des Pyrenees"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/PYRENEAN-MOUNTAIN-DOG-137.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/137g02-en.pdf"
+  },
+  {
+    "number": 138,
+    "name": "Pyrenean Sheepdog - Smooth Faced",
+    "aliases": [
+      "Chien De Berger Des Pyrenees A Face Rase"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/PYRENEAN-SHEEPDOG-SMOOTH-FACED-138.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/138g01-en.pdf"
+  },
+  {
+    "number": 139,
+    "name": "Irish Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Ireland",
+    "url": "https://www.fci.be/en/nomenclature/IRISH-TERRIER-139.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/139g03-en.pdf"
+  },
+  {
+    "number": 140,
+    "name": "Boston Terrier",
+    "status": "definitive",
+    "group": 9,
+    "country": "United States Of America",
+    "url": "https://www.fci.be/en/nomenclature/BOSTON-TERRIER-140.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/140g09-en.pdf"
+  },
+  {
+    "number": 141,
+    "name": "Long-Haired Pyrenean Sheepdog",
+    "aliases": [
+      "Chien De Berger Des Pyrenees A Poil Long"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/LONG-HAIRED-PYRENEAN-SHEEPDOG-141.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/141g01-en.pdf"
+  },
+  {
+    "number": 142,
+    "name": "Slovakian Chuvach",
+    "aliases": [
+      "Slovenský Cuvac"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Slovakia",
+    "url": "https://www.fci.be/en/nomenclature/SLOVAKIAN-CHUVACH-142.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/142g01-en.pdf"
+  },
+  {
+    "number": 143,
+    "name": "Dobermann",
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/DOBERMANN-143.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/143g02-en.pdf"
+  },
+  {
+    "number": 144,
+    "name": "Boxer",
+    "aliases": [
+      "Deutscher Boxer"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/BOXER-144.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/144g02-en.pdf"
+  },
+  {
+    "number": 145,
+    "name": "Leonberger",
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/LEONBERGER-145.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/145g02-en.pdf"
+  },
+  {
+    "number": 146,
+    "name": "Rhodesian Ridgeback",
+    "status": "definitive",
+    "group": 6,
+    "country": "South Africa",
+    "url": "https://www.fci.be/en/nomenclature/RHODESIAN-RIDGEBACK-146.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/146g06-en.pdf"
+  },
+  {
+    "number": 147,
+    "name": "Rottweiler",
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/ROTTWEILER-147.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/147g02-en.pdf"
+  },
+  {
+    "number": 148,
+    "name": "Dachshund",
+    "status": "definitive",
+    "group": 4,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/DACHSHUND-148.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/148g04-en.pdf"
+  },
+  {
+    "number": 149,
+    "name": "Bulldog",
+    "status": "definitive",
+    "group": 2,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/BULLDOG-149.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/149g02-en.pdf"
+  },
+  {
+    "number": 150,
+    "name": "Serbian Hound",
+    "aliases": [
+      "Srpski Gonic"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Serbia",
+    "url": "https://www.fci.be/en/nomenclature/SERBIAN-HOUND-150.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/150g06-en.pdf"
+  },
+  {
+    "number": 151,
+    "name": "Istrian Short-Haired Hound",
+    "aliases": [
+      "Istarski Kratkodlaki Gonic"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Croatia",
+    "url": "https://www.fci.be/en/nomenclature/ISTRIAN-SHORT-HAIRED-HOUND-151.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/151g06-en.pdf"
+  },
+  {
+    "number": 152,
+    "name": "Istrian Wire-Haired Hound",
+    "aliases": [
+      "Istarski Ostrodlaki Gonic"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Croatia",
+    "url": "https://www.fci.be/en/nomenclature/ISTRIAN-WIRE-HAIRED-HOUND-152.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/152g06-en.pdf"
+  },
+  {
+    "number": 153,
+    "name": "Dalmatian",
+    "aliases": [
+      "Dalmatinski Pas"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Croatia",
+    "url": "https://www.fci.be/en/nomenclature/DALMATIAN-153.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/153g06-en.pdf"
+  },
+  {
+    "number": 154,
+    "name": "Posavatz Hound",
+    "aliases": [
+      "Posavski Gonic"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Croatia",
+    "url": "https://www.fci.be/en/nomenclature/POSAVATZ-HOUND-154.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/154g06-en.pdf"
+  },
+  {
+    "number": 155,
+    "name": "Bosnian Broken-Haired Hound - Called Barak",
+    "aliases": [
+      "Bosanski Ostrodlaki Gonic-Barak"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Bosnia And Herzegovina",
+    "url": "https://www.fci.be/en/nomenclature/BOSNIAN-BROKEN-HAIRED-HOUND-CALLED-BARAK-155.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/155g06-en.pdf"
+  },
+  {
+    "number": 156,
+    "name": "Collie Rough",
+    "status": "definitive",
+    "group": 1,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/COLLIE-ROUGH-156.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/156g01-en.pdf"
+  },
+  {
+    "number": 157,
+    "name": "Bullmastiff",
+    "status": "definitive",
+    "group": 2,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/BULLMASTIFF-157.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/157g02-en.pdf"
+  },
+  {
+    "number": 158,
+    "name": "Greyhound",
+    "status": "definitive",
+    "group": 10,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/GREYHOUND-158.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/158g10-en.pdf"
+  },
+  {
+    "number": 159,
+    "name": "English Foxhound",
+    "status": "definitive",
+    "group": 6,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/ENGLISH-FOXHOUND-159.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/159g06-en.pdf"
+  },
+  {
+    "number": 160,
+    "name": "Irish Wolfhound",
+    "status": "definitive",
+    "group": 10,
+    "country": "Ireland",
+    "url": "https://www.fci.be/en/nomenclature/IRISH-WOLFHOUND-160.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/160g10-en.pdf"
+  },
+  {
+    "number": 161,
+    "name": "Beagle",
+    "status": "definitive",
+    "group": 6,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/BEAGLE-161.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/161g06-en.pdf"
+  },
+  {
+    "number": 162,
+    "name": "Whippet",
+    "status": "definitive",
+    "group": 10,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/WHIPPET-162.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/162g10-en.pdf"
+  },
+  {
+    "number": 163,
+    "name": "Basset Hound",
+    "status": "definitive",
+    "group": 6,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/BASSET-HOUND-163.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/163g06-en.pdf"
+  },
+  {
+    "number": 164,
+    "name": "Deerhound",
+    "status": "definitive",
+    "group": 10,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/DEERHOUND-164.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/164g10-en.pdf"
+  },
+  {
+    "number": 165,
+    "name": "Italian Spinone",
+    "aliases": [
+      "Spinone Italiano"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/ITALIAN-SPINONE-165.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/165g07-en.pdf"
+  },
+  {
+    "number": 166,
+    "name": "German Shepherd Dog",
+    "aliases": [
+      "Deutscher Schäferhund"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/166g01-en.pdf"
+  },
+  {
+    "number": 167,
+    "name": "American Cocker Spaniel",
+    "status": "definitive",
+    "group": 8,
+    "country": "United States Of America",
+    "url": "https://www.fci.be/en/nomenclature/AMERICAN-COCKER-SPANIEL-167.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/167g08-en.pdf"
+  },
+  {
+    "number": 168,
+    "name": "Dandie Dinmont Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/DANDIE-DINMONT-TERRIER-168.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/168g03-en.pdf"
+  },
+  {
+    "number": 169,
+    "name": "Fox Terrier (Wire)",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/FOX-TERRIER-WIRE-169.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/169g03-en.pdf"
+  },
+  {
+    "number": 170,
+    "name": "Castro Laboreiro Dog",
+    "aliases": [
+      "Cão De Castro Laboreiro"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Portugal",
+    "url": "https://www.fci.be/en/nomenclature/CASTRO-LABOREIRO-DOG-170.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/170g02-en.pdf"
+  },
+  {
+    "number": 171,
+    "name": "Bouvier Des Ardennes",
+    "status": "definitive",
+    "group": 1,
+    "country": "Belgium",
+    "url": "https://www.fci.be/en/nomenclature/BOUVIER-DES-ARDENNES-171.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/171g01-en.pdf"
+  },
+  {
+    "number": 172,
+    "name": "Poodle",
+    "aliases": [
+      "Caniche"
+    ],
+    "status": "definitive",
+    "group": 9,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/POODLE-172.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/172g09-en.pdf"
+  },
+  {
+    "number": 173,
+    "name": "Estrela Mountain Dog",
+    "aliases": [
+      "Cão Da Serra Da Estrela"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Portugal",
+    "url": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/173g02-en.pdf"
+  },
+  {
+    "number": 175,
+    "name": "French Spaniel",
+    "aliases": [
+      "Epagneul Français"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/FRENCH-SPANIEL-175.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/175g07-en.pdf"
+  },
+  {
+    "number": 176,
+    "name": "Picardy Sheepdog",
+    "aliases": [
+      "Berger De Picardie"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/PICARDY-SHEEPDOG-176.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/176g01-en.pdf"
+  },
+  {
+    "number": 177,
+    "name": "Ariege Pointing Dog",
+    "aliases": [
+      "Braque De L'Ariège"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/ARIEGE-POINTING-DOG-177.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/177g07-en.pdf"
+  },
+  {
+    "number": 179,
+    "name": "Bourbonnais Pointing Dog",
+    "aliases": [
+      "Braque Du Bourbonnais"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BOURBONNAIS-POINTING-DOG-179.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/179g07-en.pdf"
+  },
+  {
+    "number": 180,
+    "name": "Auvergne Pointer",
+    "aliases": [
+      "Braque D'Auvergne"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/AUVERGNE-POINTER-180.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/180g07-en.pdf"
+  },
+  {
+    "number": 181,
+    "name": "Giant Schnauzer",
+    "aliases": [
+      "Riesenschnauzer"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/GIANT-SCHNAUZER-181.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/181g02-en.pdf"
+  },
+  {
+    "number": 182,
+    "name": "Schnauzer",
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/SCHNAUZER-182.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/182g02-en.pdf"
+  },
+  {
+    "number": 183,
+    "name": "Miniature Schnauzer",
+    "aliases": [
+      "Zwergschnauzer"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/MINIATURE-SCHNAUZER-183.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/183g02-en.pdf"
+  },
+  {
+    "number": 184,
+    "name": "German Pinscher",
+    "aliases": [
+      "Deutscher Pinscher"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/GERMAN-PINSCHER-184.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/184g02-en.pdf"
+  },
+  {
+    "number": 185,
+    "name": "Miniature Pinscher",
+    "aliases": [
+      "Zwergpinscher"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/MINIATURE-PINSCHER-185.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/185g02-en.pdf"
+  },
+  {
+    "number": 186,
+    "name": "Affenpinscher",
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/AFFENPINSCHER-186.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/186g02-en.pdf"
+  },
+  {
+    "number": 187,
+    "name": "Portuguese Pointing Dog",
+    "aliases": [
+      "Perdigueiro Português"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Portugal",
+    "url": "https://www.fci.be/en/nomenclature/PORTUGUESE-POINTING-DOG-187.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/187g07-en.pdf"
+  },
+  {
+    "number": 188,
+    "name": "Sloughi",
+    "status": "definitive",
+    "group": 10,
+    "country": "Morocco",
+    "url": "https://www.fci.be/en/nomenclature/SLOUGHI-188.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/188g10-en.pdf"
+  },
+  {
+    "number": 189,
+    "name": "Finnish Lapponian Dog",
+    "aliases": [
+      "Suomenlapinkoira"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Finland",
+    "url": "https://www.fci.be/en/nomenclature/FINNISH-LAPPONIAN-DOG-189.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/189g05-en.pdf"
+  },
+  {
+    "number": 190,
+    "name": "Hovawart",
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/HOVAWART-190.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/190g02-en.pdf"
+  },
+  {
+    "number": 191,
+    "name": "Bouvier Des Flandres",
+    "aliases": [
+      "Bouvier Des Flandres-Vlaamse Koehond"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Belgium, France",
+    "url": "https://www.fci.be/en/nomenclature/BOUVIER-DES-FLANDRES-191.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/191g01-en.pdf"
+  },
+  {
+    "number": 192,
+    "name": "Kromfohrländer",
+    "status": "definitive",
+    "group": 9,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/KROMFOHRLANDER-192.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/192g09-en.pdf"
+  },
+  {
+    "number": 193,
+    "name": "Borzoi - Russian Hunting Sighthound",
+    "aliases": [
+      "Russkaya Psovaya Borzaya"
+    ],
+    "status": "definitive",
+    "group": 10,
+    "country": "Russian Federation",
+    "url": "https://www.fci.be/en/nomenclature/BORZOI-RUSSIAN-HUNTING-SIGHTHOUND-193.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/193g10-en.pdf"
+  },
+  {
+    "number": 194,
+    "name": "Bergamasco Shepherd Dog",
+    "aliases": [
+      "Cane Da Pastore Bergamasco"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/BERGAMASCO-SHEPHERD-DOG-194.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/194g01-en.pdf"
+  },
+  {
+    "number": 195,
+    "name": "Italian Volpino",
+    "aliases": [
+      "Volpino Italiano"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/ITALIAN-VOLPINO-195.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/195g05-en.pdf"
+  },
+  {
+    "number": 196,
+    "name": "Bolognese",
+    "status": "definitive",
+    "group": 9,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/BOLOGNESE-196.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/196g09-en.pdf"
+  },
+  {
+    "number": 197,
+    "name": "Neapolitan Mastiff",
+    "aliases": [
+      "Mastino Napoletano"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/NEAPOLITAN-MASTIFF-197.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/197g02-en.pdf"
+  },
+  {
+    "number": 198,
+    "name": "Italian Rough-Haired Segugio",
+    "aliases": [
+      "Segugio Italiano A Pelo Forte"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/ITALIAN-ROUGH-HAIRED-SEGUGIO-198.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/198g06-en.pdf"
+  },
+  {
+    "number": 199,
+    "name": "Cirneco Dell'Etna",
+    "status": "definitive",
+    "group": 5,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/CIRNECO-DELL-ETNA-199.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/199g05-en.pdf"
+  },
+  {
+    "number": 200,
+    "name": "Italian Sighthound",
+    "aliases": [
+      "Piccolo Levriero Italiano"
+    ],
+    "status": "definitive",
+    "group": 10,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/ITALIAN-SIGHTHOUND-200.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/200g10-en.pdf"
+  },
+  {
+    "number": 201,
+    "name": "Abruzzes And Maremma Shepherd Dog",
+    "aliases": [
+      "Cane Da Pastore Abruzzese Maremmano"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/ABRUZZES-AND-MAREMMA-SHEPHERD-DOG-201.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/201g01-en.pdf"
+  },
+  {
+    "number": 202,
+    "name": "Italian Pointing Dog",
+    "aliases": [
+      "Bracco Italiano"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/ITALIAN-POINTING-DOG-202.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/202g07-en.pdf"
+  },
+  {
+    "number": 203,
+    "name": "Norwegian Hound",
+    "aliases": [
+      "Dunker"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Norway",
+    "url": "https://www.fci.be/en/nomenclature/NORWEGIAN-HOUND-203.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/203g06-en.pdf"
+  },
+  {
+    "number": 204,
+    "name": "Spanish Hound",
+    "aliases": [
+      "Sabueso Español"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/SPANISH-HOUND-204.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/204g06-en.pdf"
+  },
+  {
+    "number": 205,
+    "name": "Chow Chow",
+    "status": "definitive",
+    "group": 5,
+    "country": "China",
+    "url": "https://www.fci.be/en/nomenclature/CHOW-CHOW-205.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/205g05-en.pdf"
+  },
+  {
+    "number": 206,
+    "name": "Japanese Chin",
+    "aliases": [
+      "Chin"
+    ],
+    "status": "definitive",
+    "group": 9,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/JAPANESE-CHIN-206.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/206g09-en.pdf"
+  },
+  {
+    "number": 207,
+    "name": "Pekingese",
+    "status": "definitive",
+    "group": 9,
+    "country": "China",
+    "url": "https://www.fci.be/en/nomenclature/PEKINGESE-207.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/207g09-en.pdf"
+  },
+  {
+    "number": 208,
+    "name": "Shih Tzu",
+    "status": "definitive",
+    "group": 9,
+    "country": "Tibet (China)",
+    "url": "https://www.fci.be/en/nomenclature/SHIH-TZU-208.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/208g09-en.pdf"
+  },
+  {
+    "number": 209,
+    "name": "Tibetan Terrier",
+    "status": "definitive",
+    "group": 9,
+    "country": "Tibet (China)",
+    "url": "https://www.fci.be/en/nomenclature/TIBETAN-TERRIER-209.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/209g09-en.pdf"
+  },
+  {
+    "number": 211,
+    "name": "Canadian Eskimo Dog",
+    "status": "definitive",
+    "group": 5,
+    "country": "Canada",
+    "url": "https://www.fci.be/en/nomenclature/CANADIAN-ESKIMO-DOG-211.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/211g05-en.pdf"
+  },
+  {
+    "number": 212,
+    "name": "Samoyed",
+    "aliases": [
+      "Samoiedskaïa Sabaka"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Northern Russia, Siberia",
+    "url": "https://www.fci.be/en/nomenclature/SAMOYED-212.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/212g05-en.pdf"
+  },
+  {
+    "number": 213,
+    "name": "Hanoverian Scent Hound",
+    "aliases": [
+      "Hannoverscher Schweisshund"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/HANOVERIAN-SCENT-HOUND-213.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/213g06-en.pdf"
+  },
+  {
+    "number": 214,
+    "name": "Hellenic Hound",
+    "aliases": [
+      "Hellinikos Ichnilatis"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Greece",
+    "url": "https://www.fci.be/en/nomenclature/HELLENIC-HOUND-214.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/214g06-en.pdf"
+  },
+  {
+    "number": 215,
+    "name": "Bichon Frise",
+    "aliases": [
+      "Bichon A Poil Frise"
+    ],
+    "status": "definitive",
+    "group": 9,
+    "country": "Belgium, France",
+    "url": "https://www.fci.be/en/nomenclature/BICHON-FRISE-215.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/215g09-en.pdf"
+  },
+  {
+    "number": 216,
+    "name": "Pudelpointer",
+    "status": "definitive",
+    "group": 7,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/PUDELPOINTER-216.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/216g07-en.pdf"
+  },
+  {
+    "number": 217,
+    "name": "Bavarian Mountain Scent Hound",
+    "aliases": [
+      "Bayerischer Gebirgsschweisshund"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/BAVARIAN-MOUNTAIN-SCENT-HOUND-217.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/217g06-en.pdf"
+  },
+  {
+    "number": 218,
+    "name": "Chihuahua",
+    "aliases": [
+      "Chihuahueño"
+    ],
+    "status": "definitive",
+    "group": 9,
+    "country": "Mexico",
+    "url": "https://www.fci.be/en/nomenclature/CHIHUAHUA-218.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/218g09-en.pdf"
+  },
+  {
+    "number": 219,
+    "name": "French Tricolour Hound",
+    "aliases": [
+      "Français Tricolore"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/FRENCH-TRICOLOUR-HOUND-219.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/219g06-en.pdf"
+  },
+  {
+    "number": 220,
+    "name": "French White & Black Hound",
+    "aliases": [
+      "Français Blanc Et Noir"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-BLACK-HOUND-220.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/220g06-en.pdf"
+  },
+  {
+    "number": 221,
+    "name": "Wetterhoun",
+    "status": "definitive",
+    "group": 8,
+    "country": "The Netherlands",
+    "url": "https://www.fci.be/en/nomenclature/WETTERHOUN-221.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/221g08-en.pdf"
+  },
+  {
+    "number": 222,
+    "name": "Stabijhoun",
+    "status": "definitive",
+    "group": 7,
+    "country": "The Netherlands",
+    "url": "https://www.fci.be/en/nomenclature/STABIJHOUN-222.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/222g07-en.pdf"
+  },
+  {
+    "number": 223,
+    "name": "Dutch Shepherd Dog",
+    "aliases": [
+      "Hollandse Herdershond"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "The Netherlands",
+    "url": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/223g01-en.pdf"
+  },
+  {
+    "number": 224,
+    "name": "Drentsche Partridge Dog",
+    "aliases": [
+      "Drentsche Patrijshond"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "The Netherlands",
+    "url": "https://www.fci.be/en/nomenclature/DRENTSCHE-PARTRIDGE-DOG-224.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/224g07-en.pdf"
+  },
+  {
+    "number": 225,
+    "name": "Fila Brasileiro",
+    "status": "definitive",
+    "group": 2,
+    "country": "Brazil",
+    "url": "https://www.fci.be/en/nomenclature/FILA-BRASILEIRO-225.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/225g02-en.pdf"
+  },
+  {
+    "number": 226,
+    "name": "Landseer (European Continental Type)",
+    "aliases": [
+      "Landseer (Europäisch-Kontinentaler Typ)"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany, Switzerland",
+    "url": "https://www.fci.be/en/nomenclature/LANDSEER-EUROPEAN-CONTINENTAL-TYPE-226.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/226g02-en.pdf"
+  },
+  {
+    "number": 227,
+    "name": "Lhasa Apso",
+    "status": "definitive",
+    "group": 9,
+    "country": "Tibet (China)",
+    "url": "https://www.fci.be/en/nomenclature/LHASA-APSO-227.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/227g09-en.pdf"
+  },
+  {
+    "number": 228,
+    "name": "Afghan Hound",
+    "status": "definitive",
+    "group": 10,
+    "country": "Afghanistan",
+    "url": "https://www.fci.be/en/nomenclature/AFGHAN-HOUND-228.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/228g10-en.pdf"
+  },
+  {
+    "number": 229,
+    "name": "Serbian Tricolour Hound",
+    "aliases": [
+      "Srpski Trobojni Gonic"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Serbia",
+    "url": "https://www.fci.be/en/nomenclature/SERBIAN-TRICOLOUR-HOUND-229.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/229g06-en.pdf"
+  },
+  {
+    "number": 230,
+    "name": "Tibetan Mastiff",
+    "aliases": [
+      "Do-Khyi"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Tibet (China)",
+    "url": "https://www.fci.be/en/nomenclature/TIBETAN-MASTIFF-230.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/230g02-en.pdf"
+  },
+  {
+    "number": 231,
+    "name": "Tibetan Spaniel",
+    "status": "definitive",
+    "group": 9,
+    "country": "Tibet (China)",
+    "url": "https://www.fci.be/en/nomenclature/TIBETAN-SPANIEL-231.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/231g09-en.pdf"
+  },
+  {
+    "number": 232,
+    "name": "Deutsch Stichelhaar",
+    "status": "definitive",
+    "group": 7,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/DEUTSCH-STICHELHAAR-232.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/232g07-en.pdf"
+  },
+  {
+    "number": 233,
+    "name": "Little Lion Dog",
+    "aliases": [
+      "Petit Chien Lion"
+    ],
+    "status": "definitive",
+    "group": 9,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/LITTLE-LION-DOG-233.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/233g09-en.pdf"
+  },
+  {
+    "number": 234,
+    "name": "Xoloitzcuintle",
+    "status": "definitive",
+    "group": 5,
+    "country": "Mexico",
+    "url": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/234g05-en.pdf"
+  },
+  {
+    "number": 235,
+    "name": "Great Dane",
+    "aliases": [
+      "Deutsche Dogge"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/GREAT-DANE-235.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/235g02-en.pdf"
+  },
+  {
+    "number": 236,
+    "name": "Australian Silky Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Australia",
+    "url": "https://www.fci.be/en/nomenclature/AUSTRALIAN-SILKY-TERRIER-236.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/236g03-en.pdf"
+  },
+  {
+    "number": 237,
+    "name": "Norwegian Buhund",
+    "aliases": [
+      "Norsk Buhund"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Norway",
+    "url": "https://www.fci.be/en/nomenclature/NORWEGIAN-BUHUND-237.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/237g05-en.pdf"
+  },
+  {
+    "number": 238,
+    "name": "Mudi",
+    "status": "definitive",
+    "group": 1,
+    "country": "Hungary",
+    "url": "https://www.fci.be/en/nomenclature/MUDI-238.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/238g01-en.pdf"
+  },
+  {
+    "number": 239,
+    "name": "Hungarian Wire-Haired Pointer",
+    "aliases": [
+      "Drótzörü Magyar Vizsla"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Hungary",
+    "url": "https://www.fci.be/en/nomenclature/HUNGARIAN-WIRE-HAIRED-POINTER-239.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/239g07-en.pdf"
+  },
+  {
+    "number": 240,
+    "name": "Hungarian Greyhound",
+    "aliases": [
+      "Magyar Agar"
+    ],
+    "status": "definitive",
+    "group": 10,
+    "country": "Hungary",
+    "url": "https://www.fci.be/en/nomenclature/HUNGARIAN-GREYHOUND-240.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/240g10-en.pdf"
+  },
+  {
+    "number": 241,
+    "name": "Hungarian Hound - Transylvanian Scent Hound",
+    "aliases": [
+      "Erdélyi Kopó"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Hungary",
+    "url": "https://www.fci.be/en/nomenclature/HUNGARIAN-HOUND-TRANSYLVANIAN-SCENT-HOUND-241.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/241g06-en.pdf"
+  },
+  {
+    "number": 242,
+    "name": "Norwegian Elkhound Grey",
+    "aliases": [
+      "Norsk Elghund Grå"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Norway",
+    "url": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-GREY-242.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/242g05-en.pdf"
+  },
+  {
+    "number": 243,
+    "name": "Alaskan Malamute",
+    "status": "definitive",
+    "group": 5,
+    "country": "United States Of America",
+    "url": "https://www.fci.be/en/nomenclature/ALASKAN-MALAMUTE-243.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/243g05-en.pdf"
+  },
+  {
+    "number": 244,
+    "name": "Slovakian Hound",
+    "aliases": [
+      "Slovenský Kopov"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Slovakia",
+    "url": "https://www.fci.be/en/nomenclature/SLOVAKIAN-HOUND-244.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/244g06-en.pdf"
+  },
+  {
+    "number": 245,
+    "name": "Bohemian Wire-Haired Pointing Griffon",
+    "aliases": [
+      "Ceský Fousek"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Czech Republic",
+    "url": "https://www.fci.be/en/nomenclature/BOHEMIAN-WIRE-HAIRED-POINTING-GRIFFON-245.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/245g07-en.pdf"
+  },
+  {
+    "number": 246,
+    "name": "Czech Terrier",
+    "aliases": [
+      "Ceský Terier"
+    ],
+    "status": "definitive",
+    "group": 3,
+    "country": "Czech Republic",
+    "url": "https://www.fci.be/en/nomenclature/CZECH-TERRIER-246.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/246g03-en.pdf"
+  },
+  {
+    "number": 247,
+    "name": "Atlas Mountain Dog (Aidi)",
+    "aliases": [
+      "Aïdi (Chien De Montagne De L'Atlas)"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Morocco",
+    "url": "https://www.fci.be/en/nomenclature/ATLAS-MOUNTAIN-DOG-AIDI-247.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/247g02-en.pdf"
+  },
+  {
+    "number": 248,
+    "name": "Pharaoh Hound",
+    "status": "definitive",
+    "group": 5,
+    "country": "Malta",
+    "url": "https://www.fci.be/en/nomenclature/PHARAOH-HOUND-248.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/248g05-en.pdf"
+  },
+  {
+    "number": 249,
+    "name": "Majorca Mastiff",
+    "aliases": [
+      "Perro Dogo Mallorquín"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/MAJORCA-MASTIFF-249.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/249g02-en.pdf"
+  },
+  {
+    "number": 250,
+    "name": "Havanese",
+    "aliases": [
+      "Bichon Havanais"
+    ],
+    "status": "definitive",
+    "group": 9,
+    "country": "Cuba",
+    "url": "https://www.fci.be/en/nomenclature/HAVANESE-250.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/250g09-en.pdf"
+  },
+  {
+    "number": 251,
+    "name": "Polish Lowland Sheepdog",
+    "aliases": [
+      "Polski Owczarek Nizinny"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Poland",
+    "url": "https://www.fci.be/en/nomenclature/POLISH-LOWLAND-SHEEPDOG-251.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/251g01-en.pdf"
+  },
+  {
+    "number": 252,
+    "name": "Polish Tatra Shepherd",
+    "aliases": [
+      "Polski Owczarek Podhalanski"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Poland",
+    "url": "https://www.fci.be/en/nomenclature/POLISH-TATRA-SHEPHERD-252.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/252g01-en.pdf"
+  },
+  {
+    "number": 253,
+    "name": "Pug",
+    "status": "definitive",
+    "group": 9,
+    "country": "China",
+    "url": "https://www.fci.be/en/nomenclature/PUG-253.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/253g09-en.pdf"
+  },
+  {
+    "number": 254,
+    "name": "Alpine Dachsbracke",
+    "aliases": [
+      "Alpenländische Dachsbracke"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Austria",
+    "url": "https://www.fci.be/en/nomenclature/ALPINE-DACHSBRACKE-254.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/254g06-en.pdf"
+  },
+  {
+    "number": 255,
+    "name": "Akita",
+    "status": "definitive",
+    "group": 5,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/AKITA-255.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/255g05-en.pdf"
+  },
+  {
+    "number": 257,
+    "name": "Shiba",
+    "status": "definitive",
+    "group": 5,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/SHIBA-257.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/257g05-en.pdf"
+  },
+  {
+    "number": 259,
+    "name": "Japanese Terrier",
+    "aliases": [
+      "Nihon Teria"
+    ],
+    "status": "definitive",
+    "group": 3,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/JAPANESE-TERRIER-259.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/259g03-en.pdf"
+  },
+  {
+    "number": 260,
+    "name": "Tosa",
+    "status": "definitive",
+    "group": 2,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/TOSA-260.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/260g02-en.pdf"
+  },
+  {
+    "number": 261,
+    "name": "Hokkaido",
+    "status": "definitive",
+    "group": 5,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/HOKKAIDO-261.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/261g05-en.pdf"
+  },
+  {
+    "number": 262,
+    "name": "Japanese Spitz",
+    "aliases": [
+      "Nihon Supittsu"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/JAPANESE-SPITZ-262.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/262g05-en.pdf"
+  },
+  {
+    "number": 263,
+    "name": "Chesapeake Bay Retriever",
+    "status": "definitive",
+    "group": 8,
+    "country": "United States Of America",
+    "url": "https://www.fci.be/en/nomenclature/CHESAPEAKE-BAY-RETRIEVER-263.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/263g08-en.pdf"
+  },
+  {
+    "number": 264,
+    "name": "Mastiff",
+    "status": "definitive",
+    "group": 2,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/MASTIFF-264.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/264g02-en.pdf"
+  },
+  {
+    "number": 265,
+    "name": "Norwegian Lundehund",
+    "aliases": [
+      "Norsk Lundehund"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Norway",
+    "url": "https://www.fci.be/en/nomenclature/NORWEGIAN-LUNDEHUND-265.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/265g05-en.pdf"
+  },
+  {
+    "number": 266,
+    "name": "Hygen Hound",
+    "aliases": [
+      "Hygenhund"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Norway",
+    "url": "https://www.fci.be/en/nomenclature/HYGEN-HOUND-266.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/266g06-en.pdf"
+  },
+  {
+    "number": 267,
+    "name": "Halden Hound",
+    "aliases": [
+      "Haldenstøver"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Norway",
+    "url": "https://www.fci.be/en/nomenclature/HALDEN-HOUND-267.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/267g06-en.pdf"
+  },
+  {
+    "number": 268,
+    "name": "Norwegian Elkhound Black",
+    "aliases": [
+      "Norsk Elghund Sort"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Norway",
+    "url": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-BLACK-268.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/268g05-en.pdf"
+  },
+  {
+    "number": 269,
+    "name": "Saluki",
+    "status": "definitive",
+    "group": 10,
+    "country": "Middle East",
+    "url": "https://www.fci.be/en/nomenclature/SALUKI-269.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/269g10-en.pdf"
+  },
+  {
+    "number": 270,
+    "name": "Siberian Husky",
+    "status": "definitive",
+    "group": 5,
+    "country": "United States Of America",
+    "url": "https://www.fci.be/en/nomenclature/SIBERIAN-HUSKY-270.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/270g05-en.pdf"
+  },
+  {
+    "number": 271,
+    "name": "Bearded Collie",
+    "status": "definitive",
+    "group": 1,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/BEARDED-COLLIE-271.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/271g01-en.pdf"
+  },
+  {
+    "number": 272,
+    "name": "Norfolk Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/NORFOLK-TERRIER-272.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/272g03-en.pdf"
+  },
+  {
+    "number": 273,
+    "name": "Canaan Dog",
+    "status": "definitive",
+    "group": 5,
+    "country": "Israel",
+    "url": "https://www.fci.be/en/nomenclature/CANAAN-DOG-273.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/273g05-en.pdf"
+  },
+  {
+    "number": 274,
+    "name": "Greenland Dog",
+    "aliases": [
+      "Grønlandshund"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Greenland",
+    "url": "https://www.fci.be/en/nomenclature/GREENLAND-DOG-274.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/274g05-en.pdf"
+  },
+  {
+    "number": 275,
+    "name": "Brazilian Tracker",
+    "aliases": [
+      "Rastreador Brasileiro"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Brazil",
+    "url": "https://www.fci.be/en/nomenclature/BRAZILIAN-TRACKER-275.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/275g06-en.pdf"
+  },
+  {
+    "number": 276,
+    "name": "Norrbottenspitz",
+    "aliases": [
+      "Norrbottenspets"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Sweden",
+    "url": "https://www.fci.be/en/nomenclature/NORRBOTTENSPITZ-276.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/276g05-en.pdf"
+  },
+  {
+    "number": 277,
+    "name": "Croatian Shepherd Dog",
+    "aliases": [
+      "Hrvatski Ovcar"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Croatia",
+    "url": "https://www.fci.be/en/nomenclature/CROATIAN-SHEPHERD-DOG-277.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/277g01-en.pdf"
+  },
+  {
+    "number": 278,
+    "name": "Karst Shepherd Dog",
+    "aliases": [
+      "Kraski Ovcar"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Slovenia",
+    "url": "https://www.fci.be/en/nomenclature/KARST-SHEPHERD-DOG-278.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/278g02-en.pdf"
+  },
+  {
+    "number": 279,
+    "name": "Montenegrin Mountain Hound",
+    "aliases": [
+      "Crnogorski Planinski Gonic"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Montenegro",
+    "url": "https://www.fci.be/en/nomenclature/MONTENEGRIN-MOUNTAIN-HOUND-279.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/279g06-en.pdf"
+  },
+  {
+    "number": 281,
+    "name": "Old Danish Pointing Dog",
+    "aliases": [
+      "Gammel Dansk Hønsehund"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Denmark",
+    "url": "https://www.fci.be/en/nomenclature/OLD-DANISH-POINTING-DOG-281.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/281g07-en.pdf"
+  },
+  {
+    "number": 282,
+    "name": "Grand Griffon Vendeen",
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/GRAND-GRIFFON-VENDEEN-282.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/282g06-en.pdf"
+  },
+  {
+    "number": 283,
+    "name": "Coton De Tulear",
+    "status": "definitive",
+    "group": 9,
+    "country": "Madagascar",
+    "url": "https://www.fci.be/en/nomenclature/COTON-DE-TULEAR-283.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/283g09-en.pdf"
+  },
+  {
+    "number": 284,
+    "name": "Lapponian Herder",
+    "aliases": [
+      "Lapinporokoira"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Finland",
+    "url": "https://www.fci.be/en/nomenclature/LAPPONIAN-HERDER-284.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/284g05-en.pdf"
+  },
+  {
+    "number": 285,
+    "name": "Spanish Greyhound",
+    "aliases": [
+      "Galgo Español"
+    ],
+    "status": "definitive",
+    "group": 10,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/SPANISH-GREYHOUND-285.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/285g10-en.pdf"
+  },
+  {
+    "number": 286,
+    "name": "American Staffordshire Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "United States Of America",
+    "url": "https://www.fci.be/en/nomenclature/AMERICAN-STAFFORDSHIRE-TERRIER-286.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/286g03-en.pdf"
+  },
+  {
+    "number": 287,
+    "name": "Australian Cattle Dog",
+    "status": "definitive",
+    "group": 1,
+    "country": "Australia",
+    "url": "https://www.fci.be/en/nomenclature/AUSTRALIAN-CATTLE-DOG-287.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/287g01-en.pdf"
+  },
+  {
+    "number": 288,
+    "name": "Chinese Crested Dog",
+    "status": "definitive",
+    "group": 9,
+    "country": "China",
+    "url": "https://www.fci.be/en/nomenclature/CHINESE-CRESTED-DOG-288.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/288g09-en.pdf"
+  },
+  {
+    "number": 289,
+    "name": "Icelandic Sheepdog",
+    "aliases": [
+      "Íslenskur Fjárhundur"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Iceland",
+    "url": "https://www.fci.be/en/nomenclature/ICELANDIC-SHEEPDOG-289.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/289g05-en.pdf"
+  },
+  {
+    "number": 290,
+    "name": "Beagle Harrier",
+    "aliases": [
+      "Beagle-Harrier"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/BEAGLE-HARRIER-290.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/290g06-en.pdf"
+  },
+  {
+    "number": 291,
+    "name": "Eurasian",
+    "aliases": [
+      "Eurasier"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/EURASIAN-291.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/291g05-en.pdf"
+  },
+  {
+    "number": 292,
+    "name": "Dogo Argentino",
+    "status": "definitive",
+    "group": 2,
+    "country": "Argentina",
+    "url": "https://www.fci.be/en/nomenclature/DOGO-ARGENTINO-292.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/292g02-en.pdf"
+  },
+  {
+    "number": 293,
+    "name": "Australian Kelpie",
+    "status": "definitive",
+    "group": 1,
+    "country": "Australia",
+    "url": "https://www.fci.be/en/nomenclature/AUSTRALIAN-KELPIE-293.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/293g01-en.pdf"
+  },
+  {
+    "number": 294,
+    "name": "Otterhound",
+    "status": "definitive",
+    "group": 6,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/OTTERHOUND-294.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/294g06-en.pdf"
+  },
+  {
+    "number": 295,
+    "name": "Harrier",
+    "status": "definitive",
+    "group": 6,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/HARRIER-295.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/295g06-en.pdf"
+  },
+  {
+    "number": 296,
+    "name": "Collie Smooth",
+    "status": "definitive",
+    "group": 1,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/COLLIE-SMOOTH-296.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/296g01-en.pdf"
+  },
+  {
+    "number": 297,
+    "name": "Border Collie",
+    "status": "definitive",
+    "group": 1,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/BORDER-COLLIE-297.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/297g01-en.pdf"
+  },
+  {
+    "number": 298,
+    "name": "Romagna Water Dog",
+    "aliases": [
+      "Lagotto Romagnolo"
+    ],
+    "status": "definitive",
+    "group": 8,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/ROMAGNA-WATER-DOG-298.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/298g08-en.pdf"
+  },
+  {
+    "number": 299,
+    "name": "German Hound",
+    "aliases": [
+      "Deutsche Bracke"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Germany",
+    "url": "https://www.fci.be/en/nomenclature/GERMAN-HOUND-299.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/299g06-en.pdf"
+  },
+  {
+    "number": 300,
+    "name": "Black And Tan Coonhound",
+    "status": "definitive",
+    "group": 6,
+    "country": "United States Of America",
+    "url": "https://www.fci.be/en/nomenclature/BLACK-AND-TAN-COONHOUND-300.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/300g06-en.pdf"
+  },
+  {
+    "number": 301,
+    "name": "American Water Spaniel",
+    "status": "definitive",
+    "group": 8,
+    "country": "United States Of America",
+    "url": "https://www.fci.be/en/nomenclature/AMERICAN-WATER-SPANIEL-301.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/301g08-en.pdf"
+  },
+  {
+    "number": 302,
+    "name": "Irish Glen Of Imaal Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Ireland",
+    "url": "https://www.fci.be/en/nomenclature/IRISH-GLEN-OF-IMAAL-TERRIER-302.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/302g03-en.pdf"
+  },
+  {
+    "number": 303,
+    "name": "American Foxhound",
+    "status": "definitive",
+    "group": 6,
+    "country": "United States Of America",
+    "url": "https://www.fci.be/en/nomenclature/AMERICAN-FOXHOUND-303.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/303g06-en.pdf"
+  },
+  {
+    "number": 304,
+    "name": "Russian-European Laika",
+    "aliases": [
+      "Russko-Evropeïskaïa Laïka"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Russian Federation",
+    "url": "https://www.fci.be/en/nomenclature/RUSSIAN-EUROPEAN-LAIKA-304.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/304g05-en.pdf"
+  },
+  {
+    "number": 305,
+    "name": "East Siberian Laika",
+    "aliases": [
+      "Vostotchno-Sibirskaïa Laïka"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Russian Federation",
+    "url": "https://www.fci.be/en/nomenclature/EAST-SIBERIAN-LAIKA-305.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/305g05-en.pdf"
+  },
+  {
+    "number": 306,
+    "name": "West Siberian Laika",
+    "aliases": [
+      "Zapadno-Sibirskaïa Laïka"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Russian Federation",
+    "url": "https://www.fci.be/en/nomenclature/WEST-SIBERIAN-LAIKA-306.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/306g05-en.pdf"
+  },
+  {
+    "number": 307,
+    "name": "Azawakh",
+    "status": "definitive",
+    "group": 10,
+    "country": "Mali",
+    "url": "https://www.fci.be/en/nomenclature/AZAWAKH-307.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/307g10-en.pdf"
+  },
+  {
+    "number": 308,
+    "name": "Dutch Smoushond",
+    "aliases": [
+      "Hollandse Smoushond"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "The Netherlands",
+    "url": "https://www.fci.be/en/nomenclature/DUTCH-SMOUSHOND-308.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/308g02-en.pdf"
+  },
+  {
+    "number": 309,
+    "name": "Shar Pei",
+    "status": "definitive",
+    "group": 2,
+    "country": "China",
+    "url": "https://www.fci.be/en/nomenclature/SHAR-PEI-309.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/309g02-en.pdf"
+  },
+  {
+    "number": 310,
+    "name": "Peruvian Hairless Dog",
+    "aliases": [
+      "Perro Sin Pelo Del Perú"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Peru",
+    "url": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/310g05-en.pdf"
+  },
+  {
+    "number": 311,
+    "name": "Saarloos Wolfhond",
+    "aliases": [
+      "Saarlooswolfhond"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "The Netherlands",
+    "url": "https://www.fci.be/en/nomenclature/SAARLOOS-WOLFHOND-311.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/311g01-en.pdf"
+  },
+  {
+    "number": 312,
+    "name": "Nova Scotia Duck Tolling Retriever",
+    "status": "definitive",
+    "group": 8,
+    "country": "Canada",
+    "url": "https://www.fci.be/en/nomenclature/NOVA-SCOTIA-DUCK-TOLLING-RETRIEVER-312.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/312g08-en.pdf"
+  },
+  {
+    "number": 313,
+    "name": "Dutch Schapendoes",
+    "aliases": [
+      "Nederlandse Schapendoes"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "The Netherlands",
+    "url": "https://www.fci.be/en/nomenclature/DUTCH-SCHAPENDOES-313.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/313g01-en.pdf"
+  },
+  {
+    "number": 314,
+    "name": "Nederlandse Kooikerhondje",
+    "status": "definitive",
+    "group": 8,
+    "country": "The Netherlands",
+    "url": "https://www.fci.be/en/nomenclature/NEDERLANDSE-KOOIKERHONDJE-314.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/314g08-en.pdf"
+  },
+  {
+    "number": 315,
+    "name": "Broholmer",
+    "status": "definitive",
+    "group": 2,
+    "country": "Denmark",
+    "url": "https://www.fci.be/en/nomenclature/BROHOLMER-315.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/315g02-en.pdf"
+  },
+  {
+    "number": 316,
+    "name": "French White And Orange Hound",
+    "aliases": [
+      "Français Blanc Et Orange"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-AND-ORANGE-HOUND-316.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/316g06-en.pdf"
+  },
+  {
+    "number": 317,
+    "name": "Kai",
+    "status": "definitive",
+    "group": 5,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/KAI-317.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/317g05-en.pdf"
+  },
+  {
+    "number": 318,
+    "name": "Kishu",
+    "status": "definitive",
+    "group": 5,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/KISHU-318.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/318g05-en.pdf"
+  },
+  {
+    "number": 319,
+    "name": "Shikoku",
+    "status": "definitive",
+    "group": 5,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/SHIKOKU-319.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/319g05-en.pdf"
+  },
+  {
+    "number": 320,
+    "name": "Wirehaired Slovakian Pointer",
+    "aliases": [
+      "Slovenský Hrubosrstý Stavac (Ohar)"
+    ],
+    "status": "definitive",
+    "group": 7,
+    "country": "Slovakia",
+    "url": "https://www.fci.be/en/nomenclature/WIREHAIRED-SLOVAKIAN-POINTER-320.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/320g07-en.pdf"
+  },
+  {
+    "number": 321,
+    "name": "Majorca Shepherd Dog",
+    "aliases": [
+      "Ca De Bestiar"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html"
+  },
+  {
+    "number": 322,
+    "name": "Great Anglo-French Tricolour Hound",
+    "aliases": [
+      "Grand Anglo-Français Tricolore"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-TRICOLOUR-HOUND-322.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/322g06-en.pdf"
+  },
+  {
+    "number": 323,
+    "name": "Great Anglo-French White And Black Hound",
+    "aliases": [
+      "Grand Anglo-Français Blanc Et Noir"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-AND-BLACK-HOUND-323.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/323g06-en.pdf"
+  },
+  {
+    "number": 324,
+    "name": "Great Anglo-French White & Orange Hound",
+    "aliases": [
+      "Grand Anglo-Français Blanc Et Orange"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-ORANGE-HOUND-324.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/324g06-en.pdf"
+  },
+  {
+    "number": 325,
+    "name": "Medium-Sized Anglo-French Hound",
+    "aliases": [
+      "Anglo-Français De Petite Venerie"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "France",
+    "url": "https://www.fci.be/en/nomenclature/MEDIUM-SIZED-ANGLO-FRENCH-HOUND-325.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/325g06-en.pdf"
+  },
+  {
+    "number": 326,
+    "name": "South Russian Shepherd Dog",
+    "aliases": [
+      "Yuzhnorusskaya Ovcharka"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Russian Federation",
+    "url": "https://www.fci.be/en/nomenclature/SOUTH-RUSSIAN-SHEPHERD-DOG-326.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/326g01-en.pdf"
+  },
+  {
+    "number": 327,
+    "name": "Russian Black Terrier",
+    "aliases": [
+      "Russkiy Tchiorny Terrier"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Russian Federation",
+    "url": "https://www.fci.be/en/nomenclature/RUSSIAN-BLACK-TERRIER-327.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/327g02-en.pdf"
+  },
+  {
+    "number": 328,
+    "name": "Caucasian Shepherd Dog",
+    "aliases": [
+      "Kavkazskaïa Ovtcharka"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Russian Federation",
+    "url": "https://www.fci.be/en/nomenclature/CAUCASIAN-SHEPHERD-DOG-328.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/328g02-en.pdf"
+  },
+  {
+    "number": 329,
+    "name": "Canarian Warren Hound",
+    "aliases": [
+      "Podenco Canario"
+    ],
+    "status": "definitive",
+    "group": 5,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/CANARIAN-WARREN-HOUND-329.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/329g05-en.pdf"
+  },
+  {
+    "number": 330,
+    "name": "Irish Red And White Setter",
+    "status": "definitive",
+    "group": 7,
+    "country": "Ireland",
+    "url": "https://www.fci.be/en/nomenclature/IRISH-RED-AND-WHITE-SETTER-330.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/330g07-en.pdf"
+  },
+  {
+    "number": 331,
+    "name": "Kangal Shepherd Dog",
+    "aliases": [
+      "Kangal Çoban Köpegi"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Turkey",
+    "url": "https://www.fci.be/en/nomenclature/KANGAL-SHEPHERD-DOG-331.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/331g02-en.pdf"
+  },
+  {
+    "number": 332,
+    "name": "Czechoslovakian Wolfdog",
+    "aliases": [
+      "Ceskoslovenský Vlciak"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Czechoslovakia",
+    "url": "https://www.fci.be/en/nomenclature/CZECHOSLOVAKIAN-WOLFDOG-332.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/332g01-en.pdf"
+  },
+  {
+    "number": 333,
+    "name": "Polish Greyhound",
+    "aliases": [
+      "Chart Polski"
+    ],
+    "status": "definitive",
+    "group": 10,
+    "country": "Poland",
+    "url": "https://www.fci.be/en/nomenclature/POLISH-GREYHOUND-333.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/333g10-en.pdf"
+  },
+  {
+    "number": 334,
+    "name": "Korea Jindo Dog",
+    "status": "definitive",
+    "group": 5,
+    "country": "Korea (Republic Of)",
+    "url": "https://www.fci.be/en/nomenclature/KOREA-JINDO-DOG-334.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/334g05-en.pdf"
+  },
+  {
+    "number": 335,
+    "name": "Central Asia Shepherd Dog",
+    "aliases": [
+      "Sredneasiatskaya Ovtcharka"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Russian Federation",
+    "url": "https://www.fci.be/en/nomenclature/CENTRAL-ASIA-SHEPHERD-DOG-335.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/335g02-en.pdf"
+  },
+  {
+    "number": 336,
+    "name": "Spanish Water Dog",
+    "aliases": [
+      "Perro De Agua Español"
+    ],
+    "status": "definitive",
+    "group": 8,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/SPANISH-WATER-DOG-336.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/336g08-en.pdf"
+  },
+  {
+    "number": 337,
+    "name": "Italian Short-Haired Segugio",
+    "aliases": [
+      "Segugio Italiano A Pelo Raso"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/ITALIAN-SHORT-HAIRED-SEGUGIO-337.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/337g06-en.pdf"
+  },
+  {
+    "number": 338,
+    "name": "Thai Ridgeback Dog",
+    "status": "definitive",
+    "group": 5,
+    "country": "Thailand",
+    "url": "https://www.fci.be/en/nomenclature/THAI-RIDGEBACK-DOG-338.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/338g05-en.pdf"
+  },
+  {
+    "number": 339,
+    "name": "Parson Russell Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/PARSON-RUSSELL-TERRIER-339.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/339g03-en.pdf"
+  },
+  {
+    "number": 340,
+    "name": "Saint Miguel Cattle Dog",
+    "aliases": [
+      "Cão Fila De São Miguel"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Portugal",
+    "url": "https://www.fci.be/en/nomenclature/SAINT-MIGUEL-CATTLE-DOG-340.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/340g02-en.pdf"
+  },
+  {
+    "number": 341,
+    "name": "Brazilian Terrier",
+    "aliases": [
+      "Terrier Brasileiro"
+    ],
+    "status": "definitive",
+    "group": 3,
+    "country": "Brazil",
+    "url": "https://www.fci.be/en/nomenclature/BRAZILIAN-TERRIER-341.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/341g03-en.pdf"
+  },
+  {
+    "number": 342,
+    "name": "Australian Shepherd",
+    "status": "definitive",
+    "group": 1,
+    "country": "United States Of America",
+    "url": "https://www.fci.be/en/nomenclature/AUSTRALIAN-SHEPHERD-342.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/342g01-en.pdf"
+  },
+  {
+    "number": 343,
+    "name": "Italian Cane Corso ",
+    "aliases": [
+      "Cane Corso Italiano"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Italy",
+    "url": "https://www.fci.be/en/nomenclature/ITALIAN-CANE-CORSO-343.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/343g02-en.pdf"
+  },
+  {
+    "number": 344,
+    "name": "American Akita",
+    "status": "definitive",
+    "group": 5,
+    "country": "Japan",
+    "url": "https://www.fci.be/en/nomenclature/AMERICAN-AKITA-344.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/344g05-en.pdf"
+  },
+  {
+    "number": 345,
+    "name": "Jack Russell Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/JACK-RUSSELL-TERRIER-345.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/345g03-en.pdf"
+  },
+  {
+    "number": 346,
+    "name": "Presa Canario",
+    "status": "definitive",
+    "group": 2,
+    "country": "Spain",
+    "url": "https://www.fci.be/en/nomenclature/PRESA-CANARIO-346.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/346g02-en.pdf"
+  },
+  {
+    "number": 347,
+    "name": "White Swiss Shepherd Dog",
+    "aliases": [
+      "Berger Blanc Suisse"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Switzerland",
+    "url": "https://www.fci.be/en/nomenclature/WHITE-SWISS-SHEPHERD-DOG-347.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/347g01-en.pdf"
+  },
+  {
+    "number": 348,
+    "name": "Taiwan Dog",
+    "status": "definitive",
+    "group": 5,
+    "country": "Taiwan",
+    "url": "https://www.fci.be/en/nomenclature/TAIWAN-DOG-348.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/348g05-en.pdf"
+  },
+  {
+    "number": 349,
+    "name": "Romanian Mioritic Shepherd Dog",
+    "aliases": [
+      "Ciobanesc Românesc Mioritic"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Romania",
+    "url": "https://www.fci.be/en/nomenclature/ROMANIAN-MIORITIC-SHEPHERD-DOG-349.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/349g01-en.pdf"
+  },
+  {
+    "number": 350,
+    "name": "Romanian Carpathian Shepherd Dog",
+    "aliases": [
+      "Ciobanesc Românesc Carpatin"
+    ],
+    "status": "definitive",
+    "group": 1,
+    "country": "Romania",
+    "url": "https://www.fci.be/en/nomenclature/ROMANIAN-CARPATHIAN-SHEPHERD-DOG-350.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/350g01-en.pdf"
+  },
+  {
+    "number": 351,
+    "name": "Australian Stumpy Tail Cattle Dog",
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/AUSTRALIAN-STUMPY-TAIL-CATTLE-DOG-351.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/351g01-en.pdf"
+  },
+  {
+    "number": 352,
+    "name": "Russian Toy",
+    "aliases": [
+      "Russkiy Toy"
+    ],
+    "status": "definitive",
+    "group": 9,
+    "country": "Russian Federation",
+    "url": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/352g09-en.pdf"
+  },
+  {
+    "number": 353,
+    "name": "Cimarrón Uruguayo",
+    "status": "definitive",
+    "group": 2,
+    "country": "Uruguay",
+    "url": "https://www.fci.be/en/nomenclature/CIMARRON-URUGUAYO-353.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/353g02-en.pdf"
+  },
+  {
+    "number": 354,
+    "name": "Polish Hunting Dog",
+    "aliases": [
+      "Gonczy Polski"
+    ],
+    "status": "definitive",
+    "group": 6,
+    "country": "Poland",
+    "url": "https://www.fci.be/en/nomenclature/POLISH-HUNTING-DOG-354.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/354g06-en.pdf"
+  },
+  {
+    "number": 355,
+    "name": "Bosnian And Herzegovinian - Croatian Shepherd Dog",
+    "aliases": [
+      "Tornjak"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Bosnia And Herzegovina, Croatia",
+    "url": "https://www.fci.be/en/nomenclature/BOSNIAN-AND-HERZEGOVINIAN-CROATIAN-SHEPHERD-DOG-355.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/355g02-en.pdf"
+  },
+  {
+    "number": 356,
+    "name": "Danish-Swedish Farmdog",
+    "aliases": [
+      "Dansk-Svensk Gårdshund"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Denmark, Sweden",
+    "url": "https://www.fci.be/en/nomenclature/DANISH-SWEDISH-FARMDOG-356.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/356g02-en.pdf"
+  },
+  {
+    "number": 357,
+    "name": "Romanian Bucovina Shepherd",
+    "aliases": [
+      "Ciobanesc Românesc De Bucovina"
+    ],
+    "status": "definitive",
+    "group": 2,
+    "country": "Romania",
+    "url": "https://www.fci.be/en/nomenclature/ROMANIAN-BUCOVINA-SHEPHERD-357.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/357g02-en.pdf"
+  },
+  {
+    "number": 358,
+    "name": "Thai Bangkaew Dog",
+    "status": "definitive",
+    "group": 5,
+    "country": "Thailand",
+    "url": "https://www.fci.be/en/nomenclature/THAI-BANGKAEW-DOG-358.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/358g05-en.pdf"
+  },
+  {
+    "number": 359,
+    "name": "Miniature Bull Terrier",
+    "status": "definitive",
+    "group": 3,
+    "country": "Great Britain",
+    "url": "https://www.fci.be/en/nomenclature/MINIATURE-BULL-TERRIER-359.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/359g03-en.pdf"
+  },
+  {
+    "number": 360,
+    "name": "Lancashire Heeler",
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/LANCASHIRE-HEELER-360.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/360g01-en.pdf"
+  },
+  {
+    "number": 361,
+    "name": "Segugio Maremmano",
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/SEGUGIO-MAREMMANO-361.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/361g06-en.pdf"
+  },
+  {
+    "number": 362,
+    "name": "Kintamani-Bali Dog",
+    "aliases": [
+      "Anjing Kintamani-Bali"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/KINTAMANI-BALI-DOG-362.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/362g05-en.pdf"
+  },
+  {
+    "number": 363,
+    "name": "Prague Ratter",
+    "aliases": [
+      "Prazsky Krysarik"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/PRAGUE-RATTER-363.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/363g09-en.pdf"
+  },
+  {
+    "number": 364,
+    "name": "Bohemian Shepherd Dog",
+    "aliases": [
+      "Chodský Pes"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/BOHEMIAN-SHEPHERD-DOG-364.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/364g01-en.pdf"
+  },
+  {
+    "number": 365,
+    "name": "Yakutian Laika",
+    "aliases": [
+      "Yakutskaya Laika"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/YAKUTIAN-LAIKA-365.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/365g05-en.pdf"
+  },
+  {
+    "number": 366,
+    "name": "Estonian Hound",
+    "aliases": [
+      "Eesti Hagijas"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/ESTONIAN-HOUND-366.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/366g06-en.pdf"
+  },
+  {
+    "number": 367,
+    "name": "Miniature American Shepherd",
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/MINIATURE-AMERICAN-SHEPHERD-367.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/367g01-en.pdf"
+  },
+  {
+    "number": 368,
+    "name": "Transmontano Mastiff",
+    "aliases": [
+      "Cão De Gado Transmontano"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/TRANSMONTANO-MASTIFF-368.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/368g02-en.pdf"
+  },
+  {
+    "number": 369,
+    "name": "Continental Bulldog",
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/CONTINENTAL-BULLDOG-369.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/369g02-en.pdf"
+  },
+  {
+    "number": 370,
+    "name": "Valencian Terrier",
+    "aliases": [
+      "Gos Rater Valencià"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/VALENCIAN-TERRIER-370.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/370g03-en.pdf"
+  },
+  {
+    "number": 371,
+    "name": "Andalusian Terrier, Sherry Terrier",
+    "aliases": [
+      "Ratonero Bodeguero Andaluz"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/ANDALUSIAN-TERRIER-SHERRY-TERRIER-371.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/371g03-en.pdf"
+  },
+  {
+    "number": 372,
+    "name": "Kazakh Tazy",
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/KAZAKH-TAZY-372.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/372g10-en.pdf"
+  },
+  {
+    "number": 373,
+    "name": "Romanian Raven Shepherd Dog",
+    "aliases": [
+      "Ciobănesc Românesc Corb"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/ROMANIAN-RAVEN-SHEPHERD-DOG-373.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/373g02-en.pdf"
+  },
+  {
+    "number": 374,
+    "name": "Brazilian Campeiro Bulldog",
+    "aliases": [
+      "Buldogue Campeiro"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/BRAZILIAN-CAMPEIRO-BULLDOG-374.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/374g02-en.pdf"
+  },
+  {
+    "number": 375,
+    "name": "Appennine Hound - Italian Hare-Hunting Dog",
+    "aliases": [
+      "Segugio Dell'Appennino"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/APPENNINE-HOUND-ITALIAN-HARE-HUNTING-DOG-375.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/375g06-en.pdf"
+  },
+  {
+    "number": 376,
+    "name": "Colombian Fino Hound",
+    "aliases": [
+      "Sabueso Fino Colombiano"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/COLOMBIAN-FINO-HOUND-376.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/376g06-en.pdf"
+  },
+  {
+    "number": 377,
+    "name": "Tatra Hound",
+    "aliases": [
+      "Tatranský Durič"
+    ],
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/TATRA-HOUND-377.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/377g06-en.pdf"
+  },
+  {
+    "number": 378,
+    "name": "Macedonian Shepherd Dog Karaman",
+    "status": "provisional",
+    "url": "https://www.fci.be/en/nomenclature/MACEDONIAN-SHEPHERD-DOG-KARAMAN-378.html",
+    "standardUrl": "https://www.fci.be/Nomenclature/Standards/378g02-en.pdf"
+  }
+]

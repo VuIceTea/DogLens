@@ -4,6 +4,7 @@ import android.net.Uri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.doglens.data.AppContainer
+import com.example.doglens.data.remote.RecognitionLimitException
 import com.example.doglens.data.repository.RecognitionRepository
 import com.example.doglens.data.repository.RecognitionFailedException
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -18,6 +19,7 @@ sealed interface RecognitionUiState {
     data class Success(val recognitionId: String) : RecognitionUiState
     data class Failed(val dogDetected: Boolean) : RecognitionUiState
     data class Unavailable(val message: String) : RecognitionUiState
+    data class Limited(val tier: String, val limit: Int, val resetAt: Long) : RecognitionUiState
 }
 
 class RecognitionViewModel(
@@ -43,6 +45,8 @@ class RecognitionViewModel(
                 throw e // bấm Back -> huỷ bình thường
             } catch (e: RecognitionFailedException) {
                 _state.value = RecognitionUiState.Failed(e.dogDetected)
+            } catch (e: RecognitionLimitException) {
+                _state.value = RecognitionUiState.Limited(e.tier, e.limit, e.resetAt)
             } catch (e: IllegalStateException) {
                 _state.value = RecognitionUiState.Unavailable(e.message ?: "Không thể xử lý ảnh.")
             } catch (_: Exception) {

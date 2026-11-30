@@ -11,8 +11,6 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.example.doglens.R
 import com.example.doglens.data.model.FavoriteDogItem
-import java.text.NumberFormat
-import java.util.Locale
 
 class FavoriteDogAdapter(
     private val onDogClick: (FavoriteDogItem) -> Unit,
@@ -37,12 +35,6 @@ class FavoriteDogAdapter(
         val description: TextView =
             view.findViewById(R.id.txtFavoriteDogDesc)
 
-        val weight: TextView =
-            view.findViewById(R.id.txtFavoriteDogWeight)
-
-        val height: TextView =
-            view.findViewById(R.id.txtFavoriteDogHeight)
-
         val removeButton: ImageButton =
             view.findViewById(R.id.btnRemoveFavorite)
     }
@@ -64,24 +56,6 @@ class FavoriteDogAdapter(
 
         holder.name.text = dog.name
         holder.description.text = dog.description
-
-        holder.weight.text = if (
-            dog.minWeightKg != null && dog.maxWeightKg != null
-        ) {
-            "${dog.minWeightKg}–${dog.maxWeightKg} kg"
-        } else if (dog.weightMedianKg != null) {
-            "${NumberFormat.getNumberInstance(Locale.forLanguageTag("vi-VN")).format(dog.weightMedianKg)} kg"
-        } else {
-            dog.weightStandard ?: "Chưa cập nhật"
-        }
-
-        holder.height.text = if (
-            dog.minHeightCm != null && dog.maxHeightCm != null
-        ) {
-            "${dog.minHeightCm}–${dog.maxHeightCm} cm"
-        } else {
-            dog.heightStandard ?: "Chưa cập nhật"
-        }
 
         holder.image.loadBreedPhoto(dog)
 

@@ -349,6 +349,77 @@
             tools:itemCount="5"
             tools:listitem="@layout/item_populardog"
             tools:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+
+        <LinearLayout
+            android:id="@+id/homeNewsSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="12dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:accessibilityHeading="true"
+                    android:fontFamily="@font/nunitosans_bold"
+                    android:text="@string/home_news_title"
+                    android:textColor="#10245E"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/btnAllHomeNews"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:drawableEnd="@drawable/ic_chevron_right"
+                    android:drawablePadding="4dp"
+                    android:focusable="true"
+                    android:fontFamily="@font/nunitosans_bold"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="4dp"
+                    android:text="@string/home_news_all"
+                    android:textColor="#0873E5" />
+            </LinearLayout>
+
+            <HorizontalScrollView
+                android:id="@+id/homeNewsScroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:overScrollMode="never"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/homeNewsRow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingEnd="12dp" />
+            </HorizontalScrollView>
+
+            <TextView
+                android:id="@+id/btnRetryHomeNews"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="12dp"
+                android:minHeight="48dp"
+                android:background="?attr/selectableItemBackground"
+                android:focusable="true"
+                android:gravity="center"
+                android:paddingVertical="8dp"
+                android:text="@string/home_news_retry"
+                android:textColor="#0873E5"
+                android:visibility="gone" />
+        </LinearLayout>
     </LinearLayout>
 </ScrollView>
 </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recognition_limit_title">Đã hết lượt nhận diện</string>
+    <string name="recognition_monthly_limit">Gói miễn phí có %1$d lượt nhận diện mỗi tháng. Bạn có thể nhận diện lại từ %2$s.</string>
+    <string name="recognition_window_limit">Bạn đã dùng hết %1$d lượt của đợt hiện tại. Lượt nhận diện được cấp lại từ %2$s.</string>
+    <string name="recognition_limit_back">Quay lại</string>
+    <string name="recognition_limit_plans">Xem các gói Premium</string>
+    <string name="recognition_native_breed_preview">Nhận diện thử nghiệm</string>
+    <string name="recognition_other_candidates">Các dự đoán khác&#10;%1$s</string>
+</resources>

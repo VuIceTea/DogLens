@@ -13,6 +13,7 @@ import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
+import androidx.appcompat.app.AlertDialog
 import androidx.annotation.DrawableRes
 import androidx.core.content.ContextCompat
 import androidx.core.os.bundleOf
@@ -24,11 +25,15 @@ import androidx.lifecycle.repeatOnLifecycle
 import com.bumptech.glide.Glide
 import com.example.doglens.MainActivity
 import com.example.doglens.R
+import com.example.doglens.ui.premium.PremiumFragment
 import com.example.doglens.utils.applyNavigationBarPadding
 import com.google.android.material.progressindicator.CircularProgressIndicator
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 class RecognitionFragment : Fragment(R.layout.fragment_recognition) {
 
@@ -102,6 +107,7 @@ class RecognitionFragment : Fragment(R.layout.fragment_recognition) {
                         }
 
                         is RecognitionUiState.Failed -> goToError(imageUri, state.dogDetected)
+                        is RecognitionUiState.Limited -> showRecognitionLimit(state)
                         is RecognitionUiState.Unavailable -> {
                             if (!navigated) {
                                 navigated = true
@@ -113,6 +119,25 @@ class RecognitionFragment : Fragment(R.layout.fragment_recognition) {
                 }
             }
         }
+    }
+
+    private fun showRecognitionLimit(state: RecognitionUiState.Limited) {
+        if (navigated) return
+        navigated = true
+        val resetAt = SimpleDateFormat("HH:mm 'ngày' dd/MM/yyyy", Locale.forLanguageTag("vi-VN"))
+            .format(Date(state.resetAt))
+        val message = if (state.tier == "free") R.string.recognition_monthly_limit else R.string.recognition_window_limit
+        val dialog = AlertDialog.Builder(requireContext())
+            .setTitle(R.string.recognition_limit_title)
+            .setMessage(getString(message, state.limit, resetAt))
+            .setNegativeButton(R.string.recognition_limit_back) { _, _ -> parentFragmentManager.popBackStack() }
+            .setOnCancelListener { parentFragmentManager.popBackStack() }
+        if (state.tier != "year") {
+            dialog.setPositiveButton(R.string.recognition_limit_plans) { _, _ ->
+                (requireActivity() as MainActivity).replaceScreen(PremiumFragment(), R.color.explore_background)
+            }
+        }
+        dialog.show()
     }
 
     override fun onDestroyView() {

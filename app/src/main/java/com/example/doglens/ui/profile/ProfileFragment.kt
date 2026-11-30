@@ -1,14 +1,13 @@
 package com.example.doglens.ui.profile
 
 import android.content.res.ColorStateList
-import android.net.Uri
 import android.os.Bundle
 import android.view.View
 import android.widget.ImageView
 import android.widget.TextView
-import androidx.activity.result.PickVisualMediaRequest
-import androidx.activity.result.contract.ActivityResultContracts
+import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.Fragment
+import androidx.core.view.updateLayoutParams
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.RecyclerView
@@ -34,6 +33,7 @@ import com.example.doglens.ui.history.HistoryFragment
 import com.example.doglens.ui.article.ViewedArticlesFragment
 import com.example.doglens.ui.notification.NotificationFragment
 import com.example.doglens.ui.premium.PremiumFragment
+import com.example.doglens.ui.premium.formatPremiumExpiry
 import com.example.doglens.ui.settings.SettingsFragment
 import com.google.firebase.auth.FirebaseAuth
 import androidx.fragment.app.viewModels
@@ -50,17 +50,6 @@ class ProfileFragment : Fragment(R.layout.fragment_profile) {
     private val accountData by lazy { FirestoreAccountData() }
     private lateinit var imgUserAvatar: ImageView
     private val userViewModel: UserViewModel by viewModels()
-
-    // Chọn ảnh từ thư viện
-    private val pickAvatarLauncher =
-        registerForActivityResult(
-            ActivityResultContracts.PickVisualMedia()
-        ) { uri: Uri? ->
-
-            if (uri != null) {
-                imgUserAvatar.setImageURI(uri)
-            }
-        }
 
     override fun onViewCreated(
         view: View,
@@ -135,14 +124,22 @@ class ProfileFragment : Fragment(R.layout.fragment_profile) {
         txtName.text = user.fullName.ifBlank { user.email }
         txtEmail.text = user.email
 
-        // Chuyển mã membership thành nội dung hiển thị
         val paymentExpiry = user.premiumUntil
         val hasPremium = if (paymentExpiry != null) {
             paymentExpiry > System.currentTimeMillis()
         } else {
             user.membership == "PREMIUM"
         }
-        txtMembership.text = if (hasPremium) "Thành viên Premium" else "Thành viên miễn phí"
+        txtMembership.setText(if (hasPremium) R.string.premium_member else R.string.premium_member_free)
+        view.findViewById<TextView>(R.id.premiumProfileTitle)
+            .setText(if (hasPremium) R.string.premium_profile_title else R.string.premium_profile_upgrade)
+        view.findViewById<TextView>(R.id.premiumProfileSubtitle).text = when {
+            hasPremium && paymentExpiry != null -> getString(R.string.premium_active_until, formatPremiumExpiry(paymentExpiry))
+            hasPremium -> getString(R.string.premium_profile_active)
+            else -> getString(R.string.premium_profile_invite)
+        }
+        view.findViewById<TextView>(R.id.btnPremium)
+            .setText(if (hasPremium) R.string.premium_profile_view else R.string.premium_profile_plans)
 
         val avatarUrl = if (
             user.hasCustomAvatar &&
@@ -169,27 +166,18 @@ class ProfileFragment : Fragment(R.layout.fragment_profile) {
 
         val imgChangeAvatar = view.findViewById<ImageView>(R.id.imgChangeAvatar)
 
-        // Bấm vào avatar
-        avatarContainer.setOnClickListener {
-            if (FirebaseAuth.getInstance().currentUser != null) {
-                openImagePicker()
-            } else {
-                openLogin()
-            }
-        }
-
-        // Bấm vào icon camera
-        imgChangeAvatar.setOnClickListener {
-            openImagePicker()
-        }
+        avatarContainer.setOnClickListener { openEditProfile(pickAvatar = true) }
+        imgChangeAvatar.setOnClickListener { openEditProfile(pickAvatar = true) }
     }
 
-    private fun openImagePicker() {
-
-        pickAvatarLauncher.launch(
-            PickVisualMediaRequest(
-                ActivityResultContracts.PickVisualMedia.ImageOnly
-            )
+    private fun openEditProfile(pickAvatar: Boolean = false) {
+        if (FirebaseAuth.getInstance().currentUser == null) {
+            openLogin()
+            return
+        }
+        (requireActivity() as MainActivity).openScreen(
+            EditProfileFragment.newInstance(pickAvatar),
+            R.color.explore_background
         )
     }
 
@@ -210,20 +198,6 @@ class ProfileFragment : Fragment(R.layout.fragment_profile) {
                 }
             }
         }
-    }
-
-    // DISPLAY USER
-    private fun displayUserInfo(view: View, user: User) {
-        view.findViewById<TextView>(R.id.txtName).text = user.fullName
-        view.findViewById<TextView>(R.id.txtEmail).text = user.email
-
-        val membershipText = when (user.membership) {
-            "FREE" -> "Thành viên miễn phí"
-            "PREMIUM" -> "Thành viên Premium"
-            else -> user.membership
-        }
-
-        view.findViewById<TextView>(R.id.txtMembership).text = membershipText
     }
 
     // DISPLAY PROFILE STATS
@@ -322,17 +296,10 @@ class ProfileFragment : Fragment(R.layout.fragment_profile) {
         view.findViewById<View>(R.id.btnPremium).setOnClickListener(openPremium)
         if (resources.configuration.run { screenWidthDp / fontScale < 330 }) {
             view.findViewById<View>(R.id.imgPremiumCorgi).visibility = View.GONE
-        }
-
-        fun openEditProfile() {
-            if (FirebaseAuth.getInstance().currentUser == null) {
-                openLogin()
-                return
+        } else {
+            view.findViewById<View>(R.id.premiumProfileContent).updateLayoutParams<FrameLayout.LayoutParams> {
+                marginEnd = 118.dp.toInt()
             }
-            (requireActivity() as MainActivity).openScreen(
-                EditProfileFragment(),
-                R.color.explore_background
-            )
         }
 
         fun bindMenu(
@@ -465,18 +432,18 @@ class ProfileFragment : Fragment(R.layout.fragment_profile) {
         // Bắt sự kiện bấm vào nút Đăng xuất
         val menuLogout = view.findViewById<View>(R.id.menuLogout)
         menuLogout.setOnClickListener {
-
-            // Đăng xuất Firebase
-            FirebaseAuth.getInstance().signOut()
-
-            // Chuyển sang màn hình LoginFragment
-            parentFragmentManager.beginTransaction()
-                .setCustomAnimations(
-                    R.anim.slide_in_left,
-                    R.anim.slide_out_right
-                )
-                .replace(R.id.fragmentContainer, LoginFragment())
-                .commit()
+            AlertDialog.Builder(requireContext())
+                .setTitle(R.string.profile_logout_confirm_title)
+                .setMessage(R.string.profile_logout_confirm_message)
+                .setNegativeButton(R.string.profile_logout_cancel, null)
+                .setPositiveButton(R.string.profile_logout_action) { _, _ ->
+                    FirebaseAuth.getInstance().signOut()
+                    parentFragmentManager.beginTransaction()
+                        .setCustomAnimations(R.anim.slide_in_left, R.anim.slide_out_right)
+                        .replace(R.id.fragmentContainer, LoginFragment())
+                        .commit()
+                }
+                .show()
         }
     }
 }

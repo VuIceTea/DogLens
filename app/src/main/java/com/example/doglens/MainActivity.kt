@@ -16,11 +16,25 @@ import androidx.fragment.app.FragmentManager
 import com.example.doglens.ui.auth.ForgotPasswordFragment
 import com.example.doglens.ui.auth.LoginFragment
 import com.example.doglens.ui.auth.RegisterFragment
+import com.example.doglens.ui.auth.ChangePasswordFragment
+import com.example.doglens.ui.article.ViewedArticlesFragment
+import com.example.doglens.ui.camera.CameraFragment
+import com.example.doglens.ui.camera.ImagePreviewFragment
 import com.example.doglens.ui.home.HomeFragment
 import com.example.doglens.ui.explore.ExploreFragment
 import com.example.doglens.ui.favorite.FavoriteFragment
 import com.example.doglens.ui.profile.ProfileFragment
+import com.example.doglens.ui.profile.EditProfileFragment
+import com.example.doglens.ui.history.HistoryFragment
+import com.example.doglens.ui.notification.NotificationFragment
+import com.example.doglens.ui.premium.PremiumFragment
+import com.example.doglens.ui.premium.PremiumCheckoutFragment
+import com.example.doglens.ui.premium.PremiumQrCheckoutFragment
+import com.example.doglens.ui.recognition.RecognitionFragment
+import com.example.doglens.ui.recognition.RecognitionErrorFragment
+import com.example.doglens.ui.recognition.ResultFragment
 import com.google.android.material.bottomnavigation.BottomNavigationView
+import com.google.firebase.auth.FirebaseAuth
 
 class MainActivity : AppCompatActivity() {
 
@@ -87,6 +101,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         bottomNavigation.setOnItemSelectedListener { item ->
+            if (item.itemId == R.id.nav_favorite && !requireAccount()) return@setOnItemSelectedListener false
             if (item.itemId == currentTabId) return@setOnItemSelectedListener true
 
             val fragment = when (item.itemId) {
@@ -194,7 +209,24 @@ class MainActivity : AppCompatActivity() {
         bottomNavigation.selectedItemId = R.id.nav_favorite
     }
 
+    fun requireAccount(): Boolean {
+        if (FirebaseAuth.getInstance().currentUser != null) return true
+        if (!supportFragmentManager.isStateSaved &&
+            supportFragmentManager.findFragmentById(R.id.fragmentContainer) !is LoginFragment
+        ) openScreen(LoginFragment(), R.color.home_background)
+        return false
+    }
+
+    private fun requiresAccount(fragment: Fragment): Boolean = when (fragment) {
+        is CameraFragment, is ImagePreviewFragment, is RecognitionFragment, is RecognitionErrorFragment,
+        is ResultFragment, is HistoryFragment, is FavoriteFragment, is ViewedArticlesFragment,
+        is NotificationFragment, is EditProfileFragment, is ChangePasswordFragment, is PremiumFragment,
+        is PremiumCheckoutFragment, is PremiumQrCheckoutFragment -> true
+        else -> false
+    }
+
     fun openScreen(fragment: Fragment, @ColorRes backgroundRes: Int = R.color.identify_background) {
+        if (requiresAccount(fragment) && !requireAccount()) return
         screenBackgroundRes = backgroundRes
         bottomNavigation.visibility = View.GONE
         applyBackground(backgroundRes, animate = false)
@@ -215,6 +247,7 @@ class MainActivity : AppCompatActivity() {
         fragment: Fragment,
         @ColorRes backgroundRes: Int = R.color.identify_background
     ) {
+        if (requiresAccount(fragment) && !requireAccount()) return
         supportFragmentManager.popBackStack()
         openScreen(fragment, backgroundRes)
     }

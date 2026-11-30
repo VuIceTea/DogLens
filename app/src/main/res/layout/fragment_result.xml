@@ -179,6 +179,15 @@
                     android:textColor="#5D6B85"
                     android:textSize="14sp" />
 
+                <TextView
+                    android:id="@+id/tvBreedCandidates"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#5D6B85"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+
             </LinearLayout>
 
             <!-- Đặc điểm nổi bật -->

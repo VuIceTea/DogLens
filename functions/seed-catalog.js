@@ -7,8 +7,7 @@ const verifiedBreeds = require("./verified-breeds.json");
 const editorialArticles = require("./editorial-articles.json");
 const { worldwideBreedDocuments } = require("./worldwide-breeds");
 const { breedGuideDocuments, editorialBreedDocuments, legacyBreedGuideDocuments } = require("./breed-guides");
-const modelBreeds = require("../app/src/main/assets/recognition/breed-catalog.json");
-const modelMetadata = require("../app/src/main/assets/recognition/model-metadata.json");
+const { profiles: vietnameseProfiles } = require("./vietnamese-breeds");
 const fciGroups = "https://www.fci.be/en/nomenclature/";
 const careSource = "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health";
 const allowedCollections = new Set([
@@ -18,18 +17,14 @@ const allowedCollections = new Set([
 
 function documents(legacy = false) {
   const existingDogIds = new Set(catalog.dogs.map((dog) => dog.id));
-  const mappedBreeds = modelBreeds.filter((breed) => breed !== null);
-  if (modelBreeds.length !== modelMetadata.breeds.length ||
-      new Set(mappedBreeds.map((breed) => breed.id)).size !== mappedBreeds.length) {
-    throw new Error("Invalid recognition breed mapping");
+  const editorialBreeds = Object.entries(verifiedBreeds);
+  if (editorialBreeds.some(([, breed]) => !breed.name || !Object.keys(breed.sources ?? {}).length) ||
+      [...existingDogIds].some(id => !Object.hasOwn(verifiedBreeds, id))) {
+    throw new Error("Each base catalog breed needs an editorial record with sources");
   }
-  if (Object.keys(verifiedBreeds).length !== mappedBreeds.length ||
-      mappedBreeds.some(({ id }) => !Object.keys(verifiedBreeds[id]?.sources ?? {}).length)) {
-    throw new Error("Each recognition breed needs an editorial record with sources");
-  }
-  const newBreeds = mappedBreeds
-    .filter(({ id }) => !existingDogIds.has(id))
-    .map(({ id, name }, index) => ({
+  const newBreeds = editorialBreeds
+    .filter(([id]) => !existingDogIds.has(id))
+    .map(([id, { name }], index) => ({
       id,
       name,
       sizeCategoryId: "unknown",
@@ -84,7 +79,7 @@ function documents(legacy = false) {
         sourceUrl: verifiedBreeds[dogId].sources["FCI · Tiêu chuẩn giống"]
       });
     }
-    for (const { id: dogId } of mappedBreeds) {
+    for (const [dogId] of editorialBreeds) {
       completeCatalog.dogCareTips.push(
         { id: `${dogId}_general_grooming`, dogId, careTipId: "grooming", sortOrder: 0,
           description: "Chọn lịch chải và dụng cụ phù hợp với bộ lông.", sourceUrl: careSource },
@@ -242,22 +237,33 @@ async function fromApplicationDefaultCredentials(projectId, rows, write, legacyR
 async function main() {
   const [projectId, ...options] = process.argv.slice(2);
   if (!/^[a-z][a-z0-9-]+$/.test(projectId ?? "") ||
-      options.some((option) => !["--write", "--verified", "--worldwide", "--breed-guides"].includes(option)) ||
+      options.some((option) => !["--write", "--verified", "--worldwide", "--breed-guides", "--vietnam-breeds"].includes(option)) ||
       options.filter((option) => option !== "--write").length > 1) {
-    throw new Error("Usage: node functions/seed-catalog.js <project-id> [--verified|--worldwide|--breed-guides] [--write]");
+    throw new Error("Usage: node functions/seed-catalog.js <project-id> [--verified|--worldwide|--breed-guides|--vietnam-breeds] [--write]");
   }
   const base = documents();
   const baseDogs = base.filter(([key]) => key.startsWith("dogs/"));
-  const worldwide = worldwideBreedDocuments(new Set(baseDogs.map(([key]) => key.slice(5))));
+  const baseIds = new Set(baseDogs.map(([key]) => key.slice(5)));
+  const worldwide = worldwideBreedDocuments(baseIds);
   const guides = options.includes("--breed-guides");
+  const vietnamese = options.includes("--vietnam-breeds");
   const allDogs = [...baseDogs, ...worldwide];
-  const rows = options.includes("--worldwide") ? worldwide
+  const vietnameseOnly = ([key]) => Object.hasOwn(vietnameseProfiles, key.slice("dogs/".length));
+  const vietnameseDogs = worldwide.filter(vietnameseOnly);
+  const previousVietnameseDogs = vietnamese ? worldwideBreedDocuments(baseIds, true).filter(vietnameseOnly) : [];
+  const rows = vietnamese ? [
+    ...editorialBreedDocuments(vietnameseDogs).filter(vietnameseOnly),
+    ...breedGuideDocuments(vietnameseDogs)
+  ] : options.includes("--worldwide") ? worldwide
     : guides ? [...editorialBreedDocuments(allDogs), ...breedGuideDocuments(allDogs)]
     : base;
   const write = options.includes("--write");
   const legacyRows = options.includes("--verified") ? new Map(documents(true)) : guides
     ? new Map([...editorialBreedDocuments(allDogs, true), ...legacyBreedGuideDocuments(allDogs)])
-    : null;
+    : vietnamese ? new Map([
+      ...editorialBreedDocuments(previousVietnameseDogs, false, true).filter(vietnameseOnly),
+      ...breedGuideDocuments(previousVietnameseDogs, true)
+    ]) : null;
   const totals = { created: 0, updated: 0, conflicts: 0 };
   const cli = process.env.DOG_LENS_FIREBASE_CLI_PACKAGE;
   for (let offset = 0; offset < rows.length; offset += 300) {

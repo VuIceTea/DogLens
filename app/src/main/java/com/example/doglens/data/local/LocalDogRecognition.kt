@@ -9,7 +9,10 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.RectF
+import com.example.doglens.BuildConfig
 import com.example.doglens.data.repository.RecognitionFailedException
+import com.example.doglens.data.model.BreedCandidate
+import com.example.doglens.data.model.UNSCORED_BREED_PREVIEW
 import org.json.JSONArray
 import org.json.JSONObject
 import java.nio.FloatBuffer
@@ -22,7 +25,27 @@ internal class LocalDogRecognition(context: Context) {
     private val assets = context.applicationContext.assets
     private val environment by lazy { OrtEnvironment.getEnvironment() }
     private val detector by lazy { loadModel("yolox_s.onnx") }
-    private val classifier by lazy { loadModel("breed-classifier-int8.onnx") }
+    private val fallbackDetector by lazy { loadModel("yolox_m.onnx") }
+    private val classifier by lazy { loadModel(metadata.getString("model")) }
+    val hasNativePreview by lazy {
+        BuildConfig.DEBUG && assets.list("recognition").orEmpty().contains("native-breed-heads.json")
+    }
+    private val nativeEncoder by lazy { loadModel("native-breed-encoder.onnx") }
+    private val nativeHeads by lazy {
+        val heads = JSONArray(assets.open("recognition/native-breed-heads.json").bufferedReader().use { it.readText() })
+        List(heads.length()) { index ->
+            val head = heads.getJSONObject(index)
+            val weights = head.getJSONArray("weights")
+            NativeHead(
+                head.getString("dogId"), DoubleArray(weights.length()) { weights.getDouble(it) },
+                head.getDouble("bias"), head.getDouble("threshold")
+            )
+        }
+    }
+    private val mastiffMetadata by lazy {
+        JSONObject(assets.open("recognition/mastiff-specialist.json").bufferedReader().use { it.readText() })
+    }
+    private val mastiffClassifier by lazy { loadModel(mastiffMetadata.getString("model")) }
     private val dachshundVision by lazy { loadModel("clip-dachshund-vision.onnx") }
     private val dachshundHead by lazy {
         JSONObject(assets.open("recognition/dachshund-head.json").bufferedReader().use { it.readText() })
@@ -31,41 +54,97 @@ internal class LocalDogRecognition(context: Context) {
         val weights = dachshundHead.getJSONArray("weights")
         DoubleArray(weights.length()) { weights.getDouble(it) }
     }
-    private val temperature by lazy {
-        val metadata = JSONObject(assets.open("recognition/model-metadata.json").bufferedReader().use { it.readText() })
-        metadata.getJSONObject("calibration").getDouble("temperature")
+    private val metadata by lazy {
+        JSONObject(assets.open("recognition/model-metadata.json").bufferedReader().use { it.readText() })
     }
+    private val temperature by lazy { metadata.getJSONObject("calibration").getDouble("temperature") }
     private val breedIds by lazy {
         val catalog = JSONArray(assets.open("recognition/breed-catalog.json").bufferedReader().use { it.readText() })
         List(catalog.length()) { catalog.optJSONObject(it)?.getString("id") }
     }
 
-    fun recognize(photo: Bitmap, onProgress: (Int) -> Unit): Pair<String, Int> {
+    fun recognize(photo: Bitmap, onProgress: (Int) -> Unit): List<BreedCandidate> {
         val bounds = detectDog(photo) ?: throw RecognitionFailedException()
         onProgress(60)
         val pixels = classificationCrop(photo, bounds)
-        recognizeDachshund(pixels)?.let { return it }
+        if (hasNativePreview) {
+            recognizeNativeBreed(pixels, classificationCrop(photo, bounds, contextScale = 1f))
+                ?.let { return listOf(it) }
+        }
+        recognizeDachshund(pixels)?.let { return listOf(BreedCandidate(it.first, it.second)) }
+        val scores = breedScores(pixels)
+        val best = scores.indices.maxBy { scores[it] }
+        if (breedIds[best] == null) throw RecognitionFailedException(dogDetected = true)
+        if (hasBreedMatch(scores, best)) return rankedCandidates(scores)
+
+        // Recheck the same dog with less background before giving up on a candidate.
+        if (scores[best] >= 0.35 && breedMargin(scores, best) >= 0.15) {
+            val tightScores = breedScores(classificationCrop(photo, bounds, contextScale = 1f))
+            if (tightScores.indices.maxBy { tightScores[it] } == best &&
+                tightScores[best] >= 0.80 && hasBreedMatch(tightScores, best)
+            ) {
+                val combined = DoubleArray(scores.size) { (scores[it] + tightScores[it]) / 2 }
+                if (hasBreedMatch(combined, best)) return rankedCandidates(combined)
+            }
+        }
+        confirmTibetanMastiff(photo, bounds, pixels, scores)?.let { return listOf(it) }
+        throw RecognitionFailedException(dogDetected = true)
+    }
+
+    private fun confirmTibetanMastiff(
+        photo: Bitmap, bounds: RectF, pixels: IntArray, generalScores: DoubleArray
+    ): BreedCandidate? {
+        val dogId = "tibetan_mastiff"
+        val candidates = generalScores.indices.sortedByDescending { generalScores[it] }.take(2)
+        if (candidates.none { breedIds[it] == dogId && generalScores[it] >= 0.12 }) return null
+
+        val labels = mastiffMetadata.getJSONArray("labels")
+        val index = (0 until labels.length()).first { labels.getString(it) == dogId }
+        val calibration = mastiffMetadata.getDouble("temperature")
+        val regular = breedScores(pixels, mastiffClassifier, calibration, labels.length())[index]
+        if (regular < 0.90) return null
+        val tight = classificationCrop(photo, bounds, contextScale = 1f)
+        val close = breedScores(tight, mastiffClassifier, calibration, labels.length())[index]
+        if (close < 0.90) return null
+        return BreedCandidate(dogId, confidencePercent(minOf(regular, close)))
+    }
+
+    private fun rankedCandidates(scores: DoubleArray): List<BreedCandidate> = scores.indices
+        .sortedByDescending { scores[it] }
+        .mapNotNull { index -> breedIds[index]?.let { BreedCandidate(it, confidencePercent(scores[index])) } }
+        .distinctBy { it.dogId }
+        .take(3)
+
+    private fun breedScores(
+        pixels: IntArray,
+        model: OrtSession = classifier,
+        calibration: Double = temperature,
+        labelCount: Int = breedIds.size
+    ): DoubleArray {
         val logits = runImageModel(
-            classifier, pixels, floatArrayOf(0.485f, 0.456f, 0.406f), floatArrayOf(0.229f, 0.224f, 0.225f)
+            model, pixels, floatArrayOf(0.485f, 0.456f, 0.406f), floatArrayOf(0.229f, 0.224f, 0.225f)
         )
-        check(logits.size == breedIds.size && logits.all { it.isFinite() }) {
+        check(logits.size == labelCount && logits.all { it.isFinite() }) {
             "Không đọc được kết quả mô hình nhận diện."
         }
 
-        val ranked = logits.indices.sortedByDescending { logits[it] }
-        val first = ranked[0]
-        val second = ranked[1]
-        val dogId = breedIds[first] ?: throw RecognitionFailedException(dogDetected = true)
-        val peak = logits[first].toDouble()
-        val total = logits.sumOf { exp((it - peak) / temperature) }
-        val score = 1.0 / total
-        val runnerUp = exp((logits[second] - peak) / temperature) / total
-        if (score < 0.65 || score - runnerUp < 0.15) throw RecognitionFailedException(dogDetected = true)
-        return dogId to (score * 100).roundToInt().coerceAtMost(99)
+        val peak = logits.max().toDouble()
+        val weights = DoubleArray(logits.size) { exp((logits[it] - peak) / calibration) }
+        val total = weights.sum()
+        return DoubleArray(weights.size) { weights[it] / total }
     }
 
+    private fun breedMargin(scores: DoubleArray, best: Int): Double =
+        scores[best] - scores.indices.filter { it != best }.maxOf { scores[it] }
+
+    private fun hasBreedMatch(scores: DoubleArray, best: Int): Boolean =
+        scores[best] >= 0.65 && breedMargin(scores, best) >= 0.15
+
+    private fun confidencePercent(score: Double): Int = (score * 100).roundToInt().coerceAtMost(99)
+
     private fun detectDog(photo: Bitmap): RectF? {
-        findDog(photo, RectF(0f, 0f, photo.width.toFloat(), photo.height.toFloat()))?.let { return it }
+        val full = RectF(0f, 0f, photo.width.toFloat(), photo.height.toFloat())
+        findDog(photo, full, detector)?.let { return it }
 
         // Match the backend's close-up passes. Each window still requires a dog detection.
         val landscape = photo.width >= photo.height
@@ -77,14 +156,15 @@ internal class LocalDogRecognition(context: Context) {
             val left = (photo.width * (if (landscape) position else 0.4f) - width / 2f).roundToInt()
             val top = (photo.height * (if (landscape) 0.4f else position) - height / 2f).roundToInt()
             val window = RectF(left.toFloat(), top.toFloat(), (left + width).toFloat(), (top + height).toFloat())
-            findDog(photo, window)?.let { return it }
+            findDog(photo, window, detector)?.let { return it }
         }
-        return null
+        return findDog(photo, full, fallbackDetector)
+            ?: findDog(photo, full, fallbackDetector, contentSize = 512)
     }
 
-    private fun findDog(photo: Bitmap, window: RectF): RectF? {
+    private fun findDog(photo: Bitmap, window: RectF, model: OrtSession, contentSize: Int = 640): RectF? {
         val size = 640
-        val ratio = size / maxOf(window.width(), window.height())
+        val ratio = contentSize / maxOf(window.width(), window.height())
         val width = (window.width() * ratio).toInt().coerceIn(1, size)
         val height = (window.height() * ratio).toInt().coerceIn(1, size)
         val pixels = modelPixels(photo, window, size, width, height)
@@ -99,7 +179,7 @@ internal class LocalDogRecognition(context: Context) {
         return OnnxTensor.createTensor(
             environment, FloatBuffer.wrap(bgr), longArrayOf(1, 3, size.toLong(), size.toLong())
         ).use { tensor ->
-            detector.run(mapOf(detector.inputNames.single() to tensor)).use { output ->
+            model.run(mapOf(model.inputNames.single() to tensor)).use { output ->
                 @Suppress("UNCHECKED_CAST")
                 val predictions = (output[0].value as Array<Array<FloatArray>>)[0]
                 decodeDogBox(predictions, window, width, height, size)
@@ -145,9 +225,9 @@ internal class LocalDogRecognition(context: Context) {
         return bestBox
     }
 
-    private fun classificationCrop(photo: Bitmap, bounds: RectF): IntArray {
+    private fun classificationCrop(photo: Bitmap, bounds: RectF, contextScale: Float = 1.18f): IntArray {
         val size = 224
-        val side = maxOf(bounds.width(), bounds.height()) * 1.18f
+        val side = maxOf(bounds.width(), bounds.height()) * contextScale
         val left = bounds.centerX() - side / 2
         val top = bounds.centerY() - side / 2
         return modelPixels(photo, RectF(left, top, left + side, top + side), size, size, size)
@@ -166,11 +246,34 @@ internal class LocalDogRecognition(context: Context) {
         if (score < dachshundHead.getDouble("minimumScore")) return null
         val logOdds = score * dachshundHead.getDouble("calibrationScale") +
             dachshundHead.getDouble("calibrationBias")
-        return dachshundHead.getString("dogId") to (100.0 / (1 + exp(-logOdds))).roundToInt().coerceAtMost(99)
+        return dachshundHead.getString("dogId") to
+            (100.0 / (1 + exp(-logOdds))).roundToInt().coerceAtMost(99)
+    }
+
+    private data class NativeHead(
+        val dogId: String, val weights: DoubleArray, val bias: Double, val threshold: Double
+    ) {
+        fun score(embedding: FloatArray): Double {
+            check(embedding.size == weights.size)
+            val norm = sqrt(embedding.sumOf { it.toDouble() * it })
+            check(norm.isFinite() && norm > 0)
+            return embedding.indices.sumOf { embedding[it] * weights[it] } / norm + bias
+        }
+    }
+
+    private fun recognizeNativeBreed(regular: IntArray, tight: IntArray): BreedCandidate? {
+        val mean = floatArrayOf(0.485f, 0.456f, 0.406f)
+        val std = floatArrayOf(0.229f, 0.224f, 0.225f)
+        val regularEmbedding = runImageModel(nativeEncoder, regular, mean, std, useFirstToken = true)
+        val tightEmbedding = runImageModel(nativeEncoder, tight, mean, std, useFirstToken = true)
+        return nativeHeads.mapNotNull { head ->
+            val score = minOf(head.score(regularEmbedding), head.score(tightEmbedding))
+            if (score >= head.threshold) head.dogId to (score - head.threshold) else null
+        }.maxByOrNull { it.second }?.let { BreedCandidate(it.first, UNSCORED_BREED_PREVIEW) }
     }
 
     private fun runImageModel(
-        model: OrtSession, pixels: IntArray, mean: FloatArray, std: FloatArray
+        model: OrtSession, pixels: IntArray, mean: FloatArray, std: FloatArray, useFirstToken: Boolean = false
     ): FloatArray {
         val plane = pixels.size
         val values = FloatArray(plane * 3)
@@ -184,7 +287,8 @@ internal class LocalDogRecognition(context: Context) {
         ).use { tensor ->
             model.run(mapOf(model.inputNames.single() to tensor)).use { output ->
                 @Suppress("UNCHECKED_CAST")
-                (output[0].value as Array<FloatArray>)[0]
+                if (useFirstToken) (output[0].value as Array<Array<FloatArray>>)[0][0]
+                else (output[0].value as Array<FloatArray>)[0]
             }
         }
     }

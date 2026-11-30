@@ -4,10 +4,12 @@ import android.net.Uri
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.google.firebase.FirebaseApp
+import com.example.doglens.R
+import com.example.doglens.data.remote.premiumApiBaseUrl
 import com.google.firebase.auth.FirebaseAuth
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
@@ -18,20 +20,54 @@ import java.net.HttpURLConnection
 import java.net.URL
 import java.util.UUID
 
-enum class PremiumPlan(val amount: Int, val days: Int) {
-    MONTH(49_000, 30),
-    YEAR(399_000, 365)
+enum class PremiumPlan(val id: String, val title: Int) {
+    MONTH("month", R.string.premium_monthly),
+    YEAR("year", R.string.premium_yearly)
 }
+
+data class PremiumPrice(val amount: Int, val days: Int)
+data class RecognitionLimits(val free: Int, val month: Int, val year: Int, val windowHours: Int)
+
+data class PremiumWebCheckout(val url: Uri, val form: String?)
+
+data class PremiumQrCheckout(
+    val orderId: String,
+    val bankName: String,
+    val bankAccount: String,
+    val recipient: String,
+    val content: String,
+    val amount: Int,
+    val imageBase64: String
+)
 
 data class PremiumCheckoutState(
     val plan: PremiumPlan = PremiumPlan.YEAR,
+    val prices: Map<PremiumPlan, PremiumPrice> = emptyMap(),
+    val recognitionLimits: RecognitionLimits? = null,
+    val pendingPrice: PremiumPrice? = null,
+    val gatewayAvailable: Boolean = true,
     val loading: Boolean = false,
     val status: String = "none",
     val premiumUntil: Long = 0,
-    val resumeUrl: Uri? = null,
-    val openUrl: Uri? = null,
+    val premiumActive: Boolean = false,
+    val currentPlan: PremiumPlan? = null,
+    val availablePlans: Set<PremiumPlan> = emptySet(),
+    val resumeWeb: PremiumWebCheckout? = null,
+    val openWeb: PremiumWebCheckout? = null,
+    val resumeQr: PremiumQrCheckout? = null,
+    val openQr: PremiumQrCheckout? = null,
     val error: String? = null
-)
+) {
+    fun displayPrice(plan: PremiumPlan): PremiumPrice? =
+        pendingPrice?.takeIf { this.plan == plan } ?: prices[plan]
+
+    fun canResume(plan: PremiumPlan): Boolean =
+        plan == this.plan && plan in availablePlans && (resumeWeb != null || resumeQr != null)
+
+    fun canStart(plan: PremiumPlan): Boolean =
+        !loading && gatewayAvailable && plan in availablePlans && prices.containsKey(plan) &&
+            status != "pending" && status != "review" && (status != "preparing" || plan == this.plan)
+}
 
 class PremiumViewModel(private val saved: SavedStateHandle) : ViewModel() {
     private val mutableState = MutableStateFlow(
@@ -40,30 +76,38 @@ class PremiumViewModel(private val saved: SavedStateHandle) : ViewModel() {
     val state = mutableState.asStateFlow()
     private val auth = FirebaseAuth.getInstance()
 
-    fun select(plan: PremiumPlan) {
-        if (state.value.loading || state.value.status == "pending" || state.value.plan == plan) return
-        saved["plan"] = plan
-        saved.remove<String>("requestId")
-        mutableState.value = state.value.copy(plan = plan, error = null)
+    fun resumeCheckout(plan: PremiumPlan) {
+        val current = state.value
+        val uid = auth.currentUser?.uid
+        if (uid == null || saved.get<String>("uid") != uid) {
+            refresh()
+        } else if (!current.loading && current.gatewayAvailable && current.canResume(plan)) {
+            mutableState.value = current.copy(openWeb = current.resumeWeb, openQr = current.resumeQr, error = null)
+        }
     }
 
-    fun checkout() {
+    fun checkout(plan: PremiumPlan, confirmedPrice: PremiumPrice) {
         val current = state.value
-        if (current.loading || current.status == "review") return
-        current.resumeUrl?.let {
-            mutableState.value = current.copy(openUrl = it, error = null)
-            return
-        }
+        if (!current.canStart(plan) || current.prices[plan] != confirmedPrice) return
+
         runRequest {
+            if (saved.get<PremiumPlan>("plan") != plan) saved.remove<String>("requestId")
+            saved["plan"] = plan
             val requestId = saved.get<String>("requestId") ?: UUID.randomUUID().toString()
             saved["requestId"] = requestId
             val result = api("/checkout", JSONObject()
-                .put("plan", current.plan.name.lowercase())
-                .put("expectedAmount", current.plan.amount)
+                .put("plan", plan.id)
+                .put("expectedAmount", confirmedPrice.amount)
+                .put("expectedDays", confirmedPrice.days)
                 .put("requestId", requestId))
-            val checkoutUrl = paymentUri(result.getString("paymentUrl"))
-            saved["orderId"] = result.getString("orderId")
-            mutableState.value = state.value.copy(status = "pending", resumeUrl = checkoutUrl, openUrl = checkoutUrl)
+            val orderId = result.getString("orderId")
+            val qr = readQr(result, orderId)
+            val web = if (qr == null) checkNotNull(readWebCheckout(result)) else null
+            saved["orderId"] = orderId
+            mutableState.value = state.value.copy(
+                status = "pending", plan = plan, pendingPrice = confirmedPrice,
+                resumeWeb = web, openWeb = web, resumeQr = qr, openQr = qr
+            )
         }
     }
 
@@ -77,32 +121,73 @@ class PremiumViewModel(private val saved: SavedStateHandle) : ViewModel() {
             api("/status")
         }
         val status = result.getString("status")
-        val pendingPlan = if (status == "pending") {
-            PremiumPlan.entries.firstOrNull { it.name.equals(result.optString("plan"), ignoreCase = true) }
-        } else null
+        val pendingPlan = PremiumPlan.entries.firstOrNull {
+            (status == "pending" || status == "preparing") && it.id == result.optString("plan")
+        }
+        val plans = result.optJSONObject("plans")
+        val currentPlan = PremiumPlan.entries.find { it.id == result.optString("currentPlan") }
+        val available = result.optJSONArray("availablePlans")
+        val limits = result.optJSONObject("recognitionLimits")?.let { quota ->
+            RecognitionLimits(quota.getInt("free"), quota.getInt("month"), quota.getInt("year"), quota.getInt("windowHours"))
+        }
+        val availablePlans = PremiumPlan.entries.filterTo(mutableSetOf()) { plan ->
+            if (available == null) !result.optBoolean("premiumActive")
+            else (0 until available.length()).any { available.optString(it) == plan.id }
+        }
+        val prices = buildMap {
+            PremiumPlan.entries.forEach { plan -> readPrice(plans?.optJSONObject(plan.id))?.let { put(plan, it) } }
+        }
+        check(prices.size == PremiumPlan.entries.size) { "Incomplete Premium plans" }
         if (pendingPlan != null) saved["plan"] = pendingPlan
-        saved["orderId"] = result.optString("orderId").takeIf { !result.isNull("orderId") }
+        val returnedOrderId = result.optString("orderId").takeIf { !result.isNull("orderId") }
+        saved["orderId"] = returnedOrderId
+        if (status == "preparing") saved["requestId"] = result.getString("requestId")
         if (status == "paid" || status == "failed" || status == "expired" || status == "review") {
             saved.remove<String>("requestId")
         }
         mutableState.value = state.value.copy(
             status = status,
-            plan = pendingPlan ?: state.value.plan,
+            plan = pendingPlan ?: state.value.plan.takeIf { it in availablePlans }
+                ?: availablePlans.firstOrNull() ?: currentPlan ?: state.value.plan,
+            prices = prices,
+            recognitionLimits = limits,
+            pendingPrice = readPrice(result.optJSONObject("pendingPrice")),
+            gatewayAvailable = result.optBoolean("gatewayAvailable", true),
             premiumUntil = result.optLong("premiumUntil"),
-            resumeUrl = if (result.isNull("paymentUrl")) null else paymentUri(result.getString("paymentUrl"))
+            premiumActive = result.optBoolean("premiumActive"),
+            currentPlan = currentPlan,
+            availablePlans = availablePlans,
+            resumeWeb = readWebCheckout(result),
+            resumeQr = returnedOrderId?.let { readQr(result, it) }
         )
     }
 
-    fun consumeOpenUrl() {
-        mutableState.value = state.value.copy(openUrl = null)
+    private fun readPrice(json: JSONObject?): PremiumPrice? {
+        val amount = json?.optInt("amount") ?: return null
+        val days = json.optInt("days")
+        return if (amount > 0 && days > 0) PremiumPrice(amount, days) else null
     }
 
-    private fun runRequest(action: suspend () -> Unit) {
-        if (state.value.loading) return
+    private fun readQr(result: JSONObject, orderId: String): PremiumQrCheckout? {
+        val qr = result.optJSONObject("qr") ?: return null
+        val image = qr.getString("imageBase64")
+        require(image.length in 1..65_536)
+        return PremiumQrCheckout(
+            orderId, qr.getString("bankName"), qr.getString("bankAccount"), qr.getString("recipient"),
+            qr.getString("content"), qr.getInt("amount"), image
+        )
+    }
+
+    fun consumeCheckout() {
+        mutableState.value = state.value.copy(openWeb = null, openQr = null)
+    }
+
+    private fun runRequest(action: suspend () -> Unit): Job? {
+        if (state.value.loading) return null
         val uid = auth.currentUser?.uid
         if (uid == null) {
             mutableState.value = PremiumCheckoutState(plan = state.value.plan, error = "Vui lòng đăng nhập để thanh toán.")
-            return
+            return null
         }
         if (saved.get<String>("uid") != uid) {
             saved["uid"] = uid
@@ -110,7 +195,7 @@ class PremiumViewModel(private val saved: SavedStateHandle) : ViewModel() {
             saved.remove<String>("requestId")
         }
         mutableState.value = state.value.copy(loading = true, error = null)
-        viewModelScope.launch {
+        return viewModelScope.launch {
             try {
                 action()
             } catch (cancelled: CancellationException) {
@@ -122,14 +207,20 @@ class PremiumViewModel(private val saved: SavedStateHandle) : ViewModel() {
                     saved.remove<String>("requestId")
                 }
                 val message = when (errorCode) {
-                    "PRICE_CHANGED" -> "Giá đã thay đổi. Vui lòng cập nhật phiên bản DogLens."
+                    "PRICE_CHANGED" -> "Giá hoặc thời hạn gói đã thay đổi. Vuốt xuống để tải lại."
+                    "PLAN_NOT_AVAILABLE" -> "Gói này không còn khả dụng cho tài khoản của bạn. Vuốt xuống để cập nhật."
+                    "GATEWAY_NOT_CONFIGURED" -> "Cổng thanh toán thử chưa được cấu hình."
                     "PROFILE_REQUIRED" -> "Hồ sơ chưa được đồng bộ. Hãy đăng nhập lại."
                     "401" -> "Phiên đăng nhập đã hết hạn. Hãy đăng nhập lại."
-                    "ORDER_PENDING" -> "Bạn có giao dịch đang chờ. Bấm Kiểm tra giao dịch để tiếp tục."
-                    "ORDER_CLOSED" -> "Đơn đã được xử lý hoặc hết hạn. Hãy kiểm tra giao dịch."
+                    "ORDER_PENDING" -> "Bạn có giao dịch đang chờ. Vuốt xuống để cập nhật."
+                    "ORDER_CLOSED" -> "Đơn đã được xử lý hoặc hết hạn. Vuốt xuống để cập nhật."
                     else -> "Chưa kết nối được dịch vụ thanh toán. Vui lòng thử lại."
                 }
-                mutableState.value = state.value.copy(error = message)
+                val current = state.value
+                mutableState.value = current.copy(
+                    error = message,
+                    prices = if (errorCode == "PRICE_CHANGED") emptyMap() else current.prices
+                )
             } finally {
                 mutableState.value = state.value.copy(loading = false)
             }
@@ -138,10 +229,10 @@ class PremiumViewModel(private val saved: SavedStateHandle) : ViewModel() {
 
     private suspend fun api(path: String, payload: JSONObject? = null): JSONObject {
         val user = auth.currentUser ?: throw PaymentError("401")
+        val baseUrl = premiumApiBaseUrl()
         val token = user.getIdToken(false).await().token ?: throw PaymentError("401")
-        val project = checkNotNull(FirebaseApp.getInstance().options.projectId)
         return withContext(Dispatchers.IO) {
-            val connection = URL("https://asia-southeast1-$project.cloudfunctions.net/premiumPayments$path")
+            val connection = URL("$baseUrl$path")
                 .openConnection() as HttpURLConnection
             try {
                 connection.instanceFollowRedirects = false
@@ -168,9 +259,12 @@ class PremiumViewModel(private val saved: SavedStateHandle) : ViewModel() {
         }
     }
 
-    private fun paymentUri(url: String): Uri = Uri.parse(url).also {
-        require(it.scheme == "https" && it.authority == "sandbox.vnpayment.vn" &&
-            it.path == "/paymentv2/vpcpay.html")
+    private fun readWebCheckout(result: JSONObject): PremiumWebCheckout? {
+        if (result.isNull("paymentUrl")) return null
+        val url = Uri.parse(result.getString("paymentUrl"))
+        val form = if (result.isNull("paymentForm")) null else result.getString("paymentForm")
+        require(isValidPaymentCheckout(url, form))
+        return PremiumWebCheckout(url, form)
     }
 
     private class PaymentError(val code: String) : Exception()

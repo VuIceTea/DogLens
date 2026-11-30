@@ -1,6 +1,7 @@
 package com.example.doglens.data.repository
 
 import com.example.doglens.data.model.User
+import com.example.doglens.data.model.ProfileField
 import com.google.firebase.auth.FirebaseUser
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.Source
@@ -73,21 +74,14 @@ class FirestoreUserRepository(
         }
     }
 
-    override suspend fun updateUser(user: User) {
-        require(user.id.isNotBlank()) {
-            "User ID không được để trống"
+    override suspend fun updateProfile(uid: String, fields: Map<ProfileField, String>, avatarUrl: String?) {
+        val updates = mutableMapOf<String, Any>()
+        fields.forEach { (field, value) -> updates[field.documentKey] = value }
+        if (avatarUrl != null) {
+            updates["customAvatarUrl"] = avatarUrl
+            updates["hasCustomAvatar"] = true
         }
-        usersCollection.document(user.id).update(
-            mapOf(
-                "fullName" to user.fullName,
-                "phoneNumber" to user.phoneNumber,
-                "birthDate" to user.birthDate,
-                "gender" to user.gender,
-                "address" to user.address,
-                "customAvatarUrl" to user.customAvatarUrl,
-                "hasCustomAvatar" to user.hasCustomAvatar
-            )
-        ).await()
+        if (updates.isNotEmpty()) usersCollection.document(uid).update(updates).await()
     }
 
     private fun User.toProfileDocument(): Map<String, Any?> = mapOf(

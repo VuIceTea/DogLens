@@ -126,13 +126,22 @@ class ResultFragment : Fragment(R.layout.fragment_result) {
             .into(view.findViewById(R.id.imgResult))
 
         view.findViewById<TextView>(R.id.tvDogName).text = dog.name
-        view.findViewById<TextView>(R.id.tvConfidence).text = "$confidence%"
+        view.findViewById<TextView>(R.id.tvConfidence).apply {
+            (parent as View).visibility = if (state.recognition.isBreedPreview) View.GONE else View.VISIBLE
+            text = "$confidence%"
+        }
         view.findViewById<TextView>(R.id.tvAccuracyLabel).text = when {
+            state.recognition.isBreedPreview -> getString(R.string.recognition_native_breed_preview)
             confidence >= 90 -> "Độ tin cậy cao"
             confidence >= 75 -> "Độ tin cậy khá"
             else -> "Độ tin cậy trung bình"
         }
         bindBreedDescription(view.findViewById(R.id.tvSummary), dog)
+        view.findViewById<TextView>(R.id.tvBreedCandidates).apply {
+            visibility = if (state.candidateLabels.isEmpty()) View.GONE else View.VISIBLE
+            text = getString(R.string.recognition_other_candidates,
+                state.candidateLabels.joinToString(" · ") { (name, score) -> "$name $score%" })
+        }
         bindRelatedArticles(view.findViewById(R.id.relatedArticlesSection), dog.id)
 
         view.findViewById<View>(R.id.resultTraitsSection).visibility =
@@ -278,8 +287,11 @@ class ResultFragment : Fragment(R.layout.fragment_result) {
     }
 
     private fun shareResult(state: ResultUiState.Content) {
-        val text =
+        val text = if (state.recognition.isBreedPreview) {
+            "DogLens · ${getString(R.string.recognition_native_breed_preview)}: ${state.dog.name} 🐶"
+        } else {
             "DogLens nhận diện: ${state.dog.name} – ${state.recognition.confidence}% độ tin cậy 🐶"
+        }
         val intent = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
             putExtra(Intent.EXTRA_TEXT, text)

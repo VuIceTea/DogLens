@@ -25,6 +25,7 @@ import com.example.doglens.data.adapter.PopularDogAdapter
 import com.example.doglens.data.model.HomeFeature
 import com.example.doglens.ui.camera.ImagePreviewFragment
 import com.example.doglens.ui.dog.DogDetailFragment
+import com.example.doglens.ui.dog.BreedCatalogFragment
 import com.example.doglens.ui.camera.CameraFragment
 import com.example.doglens.ui.article.openArticleCatalog
 import com.example.doglens.ui.article.articleCoverRowParams
@@ -150,6 +151,11 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
 
     // Hiển thị các giống chó phổ biến
     private fun setupPopularDogs(view: View) {
+        view.findViewById<View>(R.id.btnAllHomeBreeds).setOnClickListener {
+            (requireActivity() as MainActivity).openScreen(
+                BreedCatalogFragment.newInstance(), R.color.explore_background
+            )
+        }
         val recyclerView = view.findViewById<RecyclerView>(
             R.id.rvHomePopular
         )

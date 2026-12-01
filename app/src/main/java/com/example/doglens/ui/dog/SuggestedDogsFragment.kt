@@ -81,9 +81,8 @@ class SuggestedDogsFragment : Fragment(R.layout.fragment_suggested_dogs) {
         bindFilter(view, R.id.filterOrigin, SuggestedFilter.ORIGIN)
 
         val search = view.findViewById<EditText>(R.id.etSearch)
-        val initialQuery = viewModel.state.value.query.ifBlank { arguments?.getString(ARG_QUERY).orEmpty() }
-        search.setText(initialQuery)
-        if (initialQuery.isNotBlank()) viewModel.setQuery(initialQuery)
+        viewModel.initializeQuery(arguments?.getString(ARG_QUERY).orEmpty())
+        search.setText(viewModel.state.value.query)
         search.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) = Unit
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {

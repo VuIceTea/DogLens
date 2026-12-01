@@ -317,8 +317,11 @@
                 android:textStyle="bold"/>
 
             <LinearLayout
+                android:id="@+id/btnAllHomeBreeds"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:focusable="true"
                 android:gravity="center">
 
                 <TextView
@@ -327,13 +330,13 @@
                     android:text="Xem tất cả"
                     android:textColor="#1585FD"
                     android:fontFamily="@font/nunitosans_bold"/>
-                <ImageButton
+                <ImageView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:src="@drawable/ic_chevron_right"
                     android:background="@android:color/transparent"
                     android:scaleType="centerInside"
-                    android:contentDescription="chevron_right"/>
+                    android:contentDescription="@null"/>
             </LinearLayout>
         </LinearLayout>
 

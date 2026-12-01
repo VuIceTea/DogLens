@@ -19,6 +19,7 @@ import com.bumptech.glide.Glide
 import com.example.doglens.R
 import com.example.doglens.MainActivity
 import com.example.doglens.ui.dog.SuggestedDogsFragment
+import com.example.doglens.ui.dog.BreedCatalogFragment
 import com.example.doglens.ui.notification.NotificationFragment
 import com.example.doglens.utils.bindPullRefresh
 import com.example.doglens.data.adapter.ExploreCategoryAdaper
@@ -201,7 +202,10 @@ class ExploreFragment : Fragment(R.layout.fragment_explore) {
     }
 
     private fun openDirectory(title: String, section: ExploreSection? = null, groupId: String? = null, query: String = "") =
-        openScreen(SuggestedDogsFragment.directory(title, section, groupId, query))
+        openScreen(
+            if (section == null) BreedCatalogFragment.newInstance(title, query)
+            else SuggestedDogsFragment.directory(title, section, groupId, query)
+        )
 
     private fun openScreen(fragment: Fragment) =
         (requireActivity() as MainActivity).openScreen(fragment, R.color.explore_background)

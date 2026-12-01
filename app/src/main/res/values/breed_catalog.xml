@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="breedCatalogCompose" type="id" />
+    <string name="breed_catalog_title">Tất cả giống chó</string>
+    <string name="breed_catalog_search">Tìm giống chó</string>
+    <string name="breed_catalog_back">Quay lại</string>
+    <string name="breed_catalog_all">Tất cả</string>
+    <string name="breed_catalog_popular">Phổ biến</string>
+    <string name="breed_catalog_loading">Đang tải danh mục giống chó</string>
+    <string name="breed_catalog_error">Chưa tải được danh mục giống chó.</string>
+    <string name="breed_catalog_retry">Thử lại</string>
+    <string name="breed_catalog_empty">Không tìm thấy giống chó phù hợp.</string>
+</resources>

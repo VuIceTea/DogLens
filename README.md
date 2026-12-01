@@ -48,13 +48,15 @@
 
 ### Android UI
 
-- **Kotlin** and **Android XML** for the native app.
+- **Kotlin** and **Jetpack Compose Material 3** for the breed catalog, alongside existing Android XML screens.
 - **Fragments**, **RecyclerView**, and **Material Components** for screens and navigation.
 - **CameraX**, the **Android photo picker**, and **Glide** for image capture, selection, and rendering.
 
 ### State Management & Data
 
 - **ViewModel**, **StateFlow**, and **Kotlin Coroutines** for UI state and asynchronous work.
+
+To try the Compose screen, open **Home → Popular breeds → View all**, or search for a breed in **Explore**. The catalog loads Firestore data through the existing repository and supports search, sorting by popularity, pull-to-refresh, and opening breed details.
 - **Repositories** for catalog, article, recognition, and account operations.
 - **Firebase Authentication** and **Cloud Firestore** for identity and app data.
 
